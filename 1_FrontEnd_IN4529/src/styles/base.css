@@ -1,0 +1,68 @@
+/* ============================================================================
+   [MÔN 1: FRONT-END IN4529 Chương 2] FILE 2/5: base.css
+   Reset CSS, tối ưu rem co giãn theo Laptop / Tablet / Mobile, KHÓA TUYỆT ĐỐI
+   SCROLLBAR (overflow: hidden) và giữ pixel sắc nét tuyệt đối!
+   ============================================================================ */
+*, *::before, *::after {
+  box-sizing: border-box;        /* Tính kích thước gồm padding/border, chống tràn khung; */
+  margin: 0;                     /* Xóa lề mặc định; */
+  padding: 0;                    /* Xóa đệm mặc định; */
+  user-select: none;             /* Chống bôi đen nhầm khi bấm nút game; */
+}
+
+/* Quy chuẩn rem co giãn mượt theo cả bề rộng (vw) & bề cao (vh) trên Laptop, Tablet, Phone ngang */
+html {
+  font-size: clamp(10px, min(1.35vw, 2.35vh), 16px); /* Co giãn thông minh theo màn hình!; */
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden !important;   /* TUYỆT ĐỐI CẤM SCROLLBAR NGANG/DỌC!; */
+  background: #1b120b;           /* Nền gỗ trầm ngoài viền game; */
+  color: var(--ink-dark);
+  font-family: var(--font-pixel-body);
+}
+
+body, #root, canvas {
+  cursor: url('/assets/TemplateObject/UI_Cursors/cursor_arrow_classic.png') 2 2, auto !important;
+}
+
+body, #root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden !important;   /* Cấm cuộn toàn cục trên mọi thiết bị; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button, a, .clickable, select, [role="button"] {
+  cursor: url('/assets/TemplateObject/UI_Cursors/cursor_hand_point.png') 6 2, pointer !important;
+  font-family: inherit;
+}
+
+/* Hiệu ứng click chuột pixel toàn cục (dùng ảnh _click.png có sẵn trong UI_Cursors) */
+body.is-mouse-down,
+body.is-mouse-down #root,
+body.is-mouse-down canvas {
+  cursor: url('/assets/TemplateObject/UI_Cursors/cursor_arrow_classic_click.png') 2 2, auto !important;
+}
+
+body.is-mouse-down button,
+body.is-mouse-down a,
+body.is-mouse-down .clickable,
+body.is-mouse-down select,
+body.is-mouse-down [role="button"] {
+  cursor: url('/assets/TemplateObject/UI_Cursors/cursor_hand_click.png') 6 2, pointer !important;
+}
+
+button:disabled, .px-btn:disabled {
+  cursor: not-allowed !important;
+}
+
+/* Giữ 100% ảnh Pixel Art sắc nét từng điểm ảnh, không bị trình duyệt làm mờ */
+img, canvas, .pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Ẩn hoàn toàn mọi thanh cuộn nếu trình duyệt tự sinh */
+::-webkit-scrollbar { display: none; width: 0; height: 0; }

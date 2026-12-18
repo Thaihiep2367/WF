@@ -1,0 +1,33 @@
+# Multi-stage Dockerfile cho WordFarm.API (.NET 10.0 — hỗ trợ cả AMD64 & Oracle Cloud ARM64)
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /src
+
+# Sao chép csproj trước để tận dụng Docker layer cache khi restore
+COPY 2_OOP_CSharp_IN4211/WordFarm.Domain/WordFarm.Domain.csproj 2_OOP_CSharp_IN4211/WordFarm.Domain/
+COPY 2_OOP_CSharp_IN4211/WordFarm.Application/WordFarm.Application.csproj 2_OOP_CSharp_IN4211/WordFarm.Application/
+COPY 2_OOP_CSharp_IN4211/WordFarm.Infrastructure/WordFarm.Infrastructure.csproj 2_OOP_CSharp_IN4211/WordFarm.Infrastructure/
+COPY 2_OOP_CSharp_IN4211/WordFarm.API/WordFarm.API.csproj 2_OOP_CSharp_IN4211/WordFarm.API/
+RUN dotnet restore 2_OOP_CSharp_IN4211/WordFarm.API/WordFarm.API.csproj
+
+# Sao chép mã nguồn & SQL seed (khớp đường dẫn tương đối trong WordFarm.API.csproj và Program.cs)
+COPY 2_OOP_CSharp_IN4211/ 2_OOP_CSharp_IN4211/
+COPY 3_BackEnd_IN4533/database/ 3_BackEnd_IN4533/database/
+
+RUN dotnet publish 2_OOP_CSharp_IN4211/WordFarm.API/WordFarm.API.csproj \
+    -c Release \
+    -o /out \
+    --no-restore
+
+# Runtime gọn nhẹ
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+WORKDIR /app/2_OOP_CSharp_IN4211/WordFarm.API
+
+COPY --from=build /out ./
+COPY 3_BackEnd_IN4533/database/ /app/3_BackEnd_IN4533/database/
+
+ENV ASPNETCORE_URLS=http://+:5055
+ENV Urls=http://+:5055
+ENV ASPNETCORE_ENVIRONMENT=Production
+EXPOSE 5055
+
+ENTRYPOINT ["dotnet", "WordFarm.API.dll"]

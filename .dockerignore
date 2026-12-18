@@ -1,0 +1,13 @@
+# Giữ Docker build context nhỏ gọn và nhanh trên VPS
+.git
+.gitignore
+.env
+.env.prod
+PackMoi
+**/node_modules
+**/dist
+**/bin
+**/obj
+**/.vs
+**/*.log
+*.md

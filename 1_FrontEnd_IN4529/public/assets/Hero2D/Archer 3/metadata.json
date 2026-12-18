@@ -1,0 +1,36 @@
+{
+  "group_id": "fc4cc89e-cf5e-401d-afb3-c3d50ee5ff1c",
+  "states": [
+    {
+      "character": {
+        "id": "0e624bc4-1305-4ae2-81bd-63aae309e826",
+        "name": "Archer",
+        "prompt": "chibi cute archer character, big head and small body, green hooded tunic with green cape and leather belt, brown boots, holding a wooden bow in the left hand, bow fully visible and not obstructed by the body, small quiver on the back, simple blocky shapes, clean readable silhouette, soft shading with hue-shifted shadows, bright saturated colors.blurry, mixels, anti-aliasing, noisy dithering, grainy background, extra limbs, multiple characters, cropped bow, text. wooden recurve bow held in the character's left hand, arm extended forward, bow fully visible with its full curved shape and string, not blocked by the body or head, brown wood with a light string, clean pixel outline, matching the existing character's style and lighting. ",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-05T14:27:24.404750+00:00"
+      },
+      "folder": "Archer",
+      "frames": {
+        "rotations": {
+          "south": "Archer/rotations/south.png",
+          "south-east": "Archer/rotations/south-east.png",
+          "east": "Archer/rotations/east.png",
+          "north-east": "Archer/rotations/north-east.png",
+          "north": "Archer/rotations/north.png",
+          "north-west": "Archer/rotations/north-west.png",
+          "west": "Archer/rotations/west.png",
+          "south-west": "Archer/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-05T14:37:28.765648"
+}

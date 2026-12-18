@@ -1,0 +1,119 @@
+{
+  "group_id": "dc069f45-ee0b-47e7-a3d4-ad5db0b4e7ce",
+  "states": [
+    {
+      "character": {
+        "id": "a2b5f48a-c196-453e-923b-b1bfb6055877",
+        "name": "hunter",
+        "prompt": "chibi cute hunter, big head and small body, green hooded cloak, brown leather vest, fur-trimmed boots, holding a long old-fashioned hunting rifle with a wooden stock and brass barrel in both hands, small ammo pouch on the belt, rifle fully visible with its full length and not obstructed by the body or head, simple blocky shapes, clean readable silhouette, selective outline, soft shading with hue-shifted shadows, bright saturated colors",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-08T06:42:50.670343+00:00"
+      },
+      "folder": "hunter",
+      "frames": {
+        "rotations": {
+          "south": "hunter/rotations/south.png",
+          "south-east": "hunter/rotations/south-east.png",
+          "east": "hunter/rotations/east.png",
+          "north-east": "hunter/rotations/north-east.png",
+          "north": "hunter/rotations/north.png",
+          "north-west": "hunter/rotations/north-west.png",
+          "west": "hunter/rotations/west.png",
+          "south-west": "hunter/rotations/south-west.png"
+        },
+        "animations": {
+          "Walking": {
+            "south-east": [
+              "hunter/animations/Walking/south-east/frame_000.png",
+              "hunter/animations/Walking/south-east/frame_001.png",
+              "hunter/animations/Walking/south-east/frame_002.png",
+              "hunter/animations/Walking/south-east/frame_003.png",
+              "hunter/animations/Walking/south-east/frame_004.png",
+              "hunter/animations/Walking/south-east/frame_005.png",
+              "hunter/animations/Walking/south-east/frame_006.png",
+              "hunter/animations/Walking/south-east/frame_007.png"
+            ],
+            "north": [
+              "hunter/animations/Walking/north/frame_000.png",
+              "hunter/animations/Walking/north/frame_001.png",
+              "hunter/animations/Walking/north/frame_002.png",
+              "hunter/animations/Walking/north/frame_003.png",
+              "hunter/animations/Walking/north/frame_004.png",
+              "hunter/animations/Walking/north/frame_005.png",
+              "hunter/animations/Walking/north/frame_006.png",
+              "hunter/animations/Walking/north/frame_007.png"
+            ],
+            "north-east": [
+              "hunter/animations/Walking/north-east/frame_000.png",
+              "hunter/animations/Walking/north-east/frame_001.png",
+              "hunter/animations/Walking/north-east/frame_002.png",
+              "hunter/animations/Walking/north-east/frame_003.png",
+              "hunter/animations/Walking/north-east/frame_004.png",
+              "hunter/animations/Walking/north-east/frame_005.png",
+              "hunter/animations/Walking/north-east/frame_006.png",
+              "hunter/animations/Walking/north-east/frame_007.png"
+            ],
+            "south": [
+              "hunter/animations/Walking/south/frame_000.png",
+              "hunter/animations/Walking/south/frame_001.png",
+              "hunter/animations/Walking/south/frame_002.png",
+              "hunter/animations/Walking/south/frame_003.png",
+              "hunter/animations/Walking/south/frame_004.png",
+              "hunter/animations/Walking/south/frame_005.png",
+              "hunter/animations/Walking/south/frame_006.png",
+              "hunter/animations/Walking/south/frame_007.png"
+            ],
+            "east": [
+              "hunter/animations/Walking/east/frame_000.png",
+              "hunter/animations/Walking/east/frame_001.png",
+              "hunter/animations/Walking/east/frame_002.png",
+              "hunter/animations/Walking/east/frame_003.png",
+              "hunter/animations/Walking/east/frame_004.png",
+              "hunter/animations/Walking/east/frame_005.png",
+              "hunter/animations/Walking/east/frame_006.png",
+              "hunter/animations/Walking/east/frame_007.png"
+            ],
+            "west": [
+              "hunter/animations/Walking/west/frame_000.png",
+              "hunter/animations/Walking/west/frame_001.png",
+              "hunter/animations/Walking/west/frame_002.png",
+              "hunter/animations/Walking/west/frame_003.png",
+              "hunter/animations/Walking/west/frame_004.png",
+              "hunter/animations/Walking/west/frame_005.png",
+              "hunter/animations/Walking/west/frame_006.png",
+              "hunter/animations/Walking/west/frame_007.png"
+            ],
+            "north-west": [
+              "hunter/animations/Walking/north-west/frame_000.png",
+              "hunter/animations/Walking/north-west/frame_001.png",
+              "hunter/animations/Walking/north-west/frame_002.png",
+              "hunter/animations/Walking/north-west/frame_003.png",
+              "hunter/animations/Walking/north-west/frame_004.png",
+              "hunter/animations/Walking/north-west/frame_005.png",
+              "hunter/animations/Walking/north-west/frame_006.png",
+              "hunter/animations/Walking/north-west/frame_007.png"
+            ],
+            "south-west": [
+              "hunter/animations/Walking/south-west/frame_000.png",
+              "hunter/animations/Walking/south-west/frame_001.png",
+              "hunter/animations/Walking/south-west/frame_002.png",
+              "hunter/animations/Walking/south-west/frame_003.png",
+              "hunter/animations/Walking/south-west/frame_004.png",
+              "hunter/animations/Walking/south-west/frame_005.png",
+              "hunter/animations/Walking/south-west/frame_006.png",
+              "hunter/animations/Walking/south-west/frame_007.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-08T16:59:38.762094"
+}

@@ -1,0 +1,34 @@
+/* ============================================================================
+   [MÔN 1: FRONT-END IN4529 Chương 2] FILE 1/5: tokens.css
+   Khai báo tập trung toàn bộ biến Design Tokens, bảng màu gỗ sáng/kem Stardew,
+   màu 7 bậc Tier (D -> SS) và quy chuẩn kích thước rem responsive.
+   ============================================================================ */
+:root {
+  /* Tông màu giấy da & gỗ sáng ấm kiểu Stardew Valley (nổi bật trên nền hang tối!) */
+  --wood-dark: #4b2d18;          /* Viền gỗ nâu đậm tạo khung pixel; */
+  --wood-mid: #8b552b;           /* Viền gỗ giữa ấm áp; */
+  --wood-light: #c98a4b;         /* Viền gỗ sáng nhấn nổi; */
+  --parchment-bg: #f6dfba;       /* Nền giấy da kem sáng ấm đọc cực rõ; */
+  --parchment-deep: #e6c38d;     /* Nền giấy da đậm cho ô phụ; */
+  --ink-dark: #381e0e;           /* Màu mực nâu đen dễ đọc trên nền kem; */
+  --ink-soft: #6a4021;           /* Màu chữ phụ dịu mắt; */
+
+  /* Màu trạng thái RPG & Từ vựng */
+  --hp-red: #e04646;             /* Thanh máu & từ CẦN ÔN; */
+  --ok-green: #2fa34b;           /* Thành công & từ ĐÃ THUỘC; */
+  --gold-accent: #f3b833;        /* Vàng kim & hào quang nổi sáng; */
+  --sky-blue: #3b96e8;           /* Xanh nước / Mana / Nút gợi ý; */
+
+  /* Màu viền 7 bậc Tier Vật Phẩm (D -> SS) */
+  --tier-D: #8c939e;
+  --tier-C: #3db35c;
+  --tier-B: #3a96ec;
+  --tier-A: #a855f7;
+  --tier-S: #f59e0b;
+  --tier-SPlus: #ef4444;
+  --tier-SS: #facc15;
+
+  /* Font Pixel hỗ trợ tiếng Việt rõ nét */
+  --font-pixel-title: 'Silkscreen', 'Courier New', monospace;
+  --font-pixel-body: 'VT323', 'Consolas', monospace;
+}

@@ -1,0 +1,36 @@
+{
+  "group_id": "da56ad79-25eb-4162-ba05-8f21c85f5f88",
+  "states": [
+    {
+      "character": {
+        "id": "fd8f680e-ded7-4675-8997-9abecccb7c98",
+        "name": "Farmer",
+        "prompt": "cute chibi farmer boy, oversized head, tiny body, wide-brim straw hat, short brown hair, white shirt with rolled-up sleeves, blue overalls, brown boots, standing front view, gripping a long wooden pitchfork with three metal tines in his left hand on the right side of the image, pitchfork held upright and pointing up, whole pitchfork visible from handle to tines, not hidden by the body or hat, right arm relaxed at his side, simple blocky shapes, clean silhouette, selective outline, soft hue-shifted shading, bright saturated colors",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-05T14:55:00.383028+00:00"
+      },
+      "folder": "Farmer",
+      "frames": {
+        "rotations": {
+          "south": "Farmer/rotations/south.png",
+          "south-east": "Farmer/rotations/south-east.png",
+          "east": "Farmer/rotations/east.png",
+          "north-east": "Farmer/rotations/north-east.png",
+          "north": "Farmer/rotations/north.png",
+          "north-west": "Farmer/rotations/north-west.png",
+          "west": "Farmer/rotations/west.png",
+          "south-west": "Farmer/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-05T14:58:07.054329"
+}

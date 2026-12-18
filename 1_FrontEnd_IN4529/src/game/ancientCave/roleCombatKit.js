@@ -1,0 +1,302 @@
+// ============================================================================
+// roleCombatKit.js — Bộ 44 Chiêu Thức Độc Nhất (11 Role × 3 Chiêu [Q][W][E] + 1 Ulti [R])
+// Kèm Nội Tại riêng & bảng sát thương PvE / PvP độc lập cho Hang Cổ Phía Bắc MOBA!
+// ============================================================================
+import { ROLES, ROLE_ULTIMATES } from '../../data/gameCatalog';
+
+export const ROLE_COMBAT_KITS = {
+  Farmer: {
+    id: 'Farmer',
+    style: 'melee',
+    maxHpBonus: 3,
+    speedMult: 1.04,
+    damageBonus: 1,
+    critBonus: 0.08,
+    goldMult: 1.25,
+    expMult: 1.0,
+    dodgeChance: 0,
+    cdrMult: 1.0,
+    accent: '#facc15',
+    meleeCombo: [
+      { fxId: 'melee/spear-sweep', dmgMult: 1.05, range: 52, arcRad: 1.75, cooldown: 0.29, pushMult: 1.1, fullCircle: false },
+      { fxId: 'melee/sword-slash', dmgMult: 1.20, range: 52, arcRad: 1.95, cooldown: 0.29, pushMult: 1.15, fullCircle: false },
+      { fxId: 'melee/spin-slash',  dmgMult: 1.75, range: 62, arcRad: Math.PI * 2, cooldown: 0.42, pushMult: 1.65, fullCircle: true, label: 'GẶT LÚA!' },
+    ],
+    skills: {
+      Q: { id: 'farmer_q', vfxKey: 'farmer_q', nameVi: 'Phóng Liềm Xoay', cost: 10, cooldown: 5.0, pveDmg: 6, pvpDmg: 130, desc: 'Ném lưỡi liềm vàng xoay tròn bay đi và quay về, cắt trúng cả 2 lượt.' },
+      W: { id: 'farmer_w', vfxKey: 'farmer_w', nameVi: 'Luống Đất Nứt', cost: 14, cooldown: 6.5, pveDmg: 7, pvpDmg: 160, desc: 'Bổ cuốc tạo rãnh đất nứt phía trước, gây sát thương và làm chậm 2.2s.' },
+      E: { id: 'farmer_e', vfxKey: 'farmer_e', nameVi: 'Cọc Bù Nhìn', cost: 16, cooldown: 8.5, pveDmg: 6, pvpDmg: 145, desc: 'Dựng bù nhìn rơm hút đòn trong 4s rồi phát nổ tung rơm & hồi nhẹ máu.' },
+      R: { id: 'farmer_r', vfxKey: 'farmer_r', nameVi: 'Bão Mùa Vàng', cost: 55, cooldown: 11.5, pveDmg: 11, pvpDmg: 255, desc: 'Tạo cơn lốc bông lúa + 6 quả bí ngô nổ liên hoàn quanh người và hồi máu.' },
+    },
+    passive: { id: 'bountiful_harvest', nameVi: 'Mùa Vụ Bội Thu', icon: '🌾', desc: 'Mỗi 5 đòn trúng rơi +8 Vàng và hồi +4 Linh Hồn.' },
+  },
+
+  Ranger: {
+    id: 'Ranger',
+    style: 'ranged',
+    maxHpBonus: 1,
+    speedMult: 1.09,
+    damageBonus: 0,
+    critBonus: 0.16,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0.08,
+    cdrMult: 1.0,
+    accent: '#4ade80',
+    ranged: {
+      cooldown: 0.28, speed: 355, range: 245, damage: 4, pierce: 1,
+      core: '#d9f99d', trailColor: '#4ade80', radius: 4, spreadOnRoll: true, sound: 'arrow', hitFx: 'impacts/hit-spark',
+    },
+    skills: {
+      Q: { id: 'ranger_q', vfxKey: 'ranger_q', nameVi: 'Tên Xuyên Gió', cost: 12, cooldown: 4.5, pveDmg: 7, pvpDmg: 155, desc: 'Bắn mũi tên xuyên phá kéo vệt gió xoáy tầm cực xa.' },
+      W: { id: 'ranger_w', vfxKey: 'ranger_w', nameVi: 'Tên Lửa Pháo Hoa', cost: 15, cooldown: 6.5, pveDmg: 8, pvpDmg: 175, desc: 'Bắn mũi tên nổ pháo hoa AOE và thiêu đốt kẻ địch 2.5s.' },
+      E: { id: 'ranger_e', vfxKey: 'ranger_e', nameVi: 'Bật Nhảy Lùi', cost: 14, cooldown: 7.5, pveDmg: 5, pvpDmg: 125, desc: 'Nhào lộn lùi lại tạo khoảng cách và bắn quạt 3 mũi tên gai làm chậm.' },
+      R: { id: 'ranger_r', vfxKey: 'ranger_r', nameVi: 'Vũ Bão Thiên Tiễn', cost: 55, cooldown: 11.5, pveDmg: 12, pvpDmg: 270, desc: 'Khóa vùng ngắm và trút 3 đợt mưa tên dày đặc từ bầu trời.' },
+    },
+    passive: { id: 'steady_aim', nameVi: 'Ngắm Chuẩn', icon: '🎯', desc: 'Đứng yên 1 giây giúp đòn bắn kế tiếp chắc chắn 100% Chí Mạng.' },
+  },
+
+  Assassin: {
+    id: 'Assassin',
+    style: 'melee',
+    maxHpBonus: 0,
+    speedMult: 1.16,
+    damageBonus: 2,
+    critBonus: 0.22,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0.14,
+    cdrMult: 1.0,
+    accent: '#f43f5e',
+    meleeCombo: [
+      { fxId: 'melee/claw-swipe',  dmgMult: 1.05, range: 48, arcRad: 1.7, cooldown: 0.22, pushMult: 0.8, fullCircle: false },
+      { fxId: 'melee/sword-slash', dmgMult: 1.25, range: 50, arcRad: 1.9, cooldown: 0.23, pushMult: 0.9, fullCircle: false },
+      { fxId: 'melee/spin-slash',  dmgMult: 1.85, range: 58, arcRad: Math.PI * 2, cooldown: 0.34, pushMult: 1.2, fullCircle: true, label: 'ẢNH TRẢM!' },
+    ],
+    skills: {
+      Q: { id: 'assassin_q', vfxKey: 'assassin_q', nameVi: 'Phi Tiêu Huyết Nguyệt', cost: 10, cooldown: 4.5, pveDmg: 6, pvpDmg: 145, desc: 'Phóng phi tiêu đỏ thẫm xoay tít gây sát thương tầm xa & làm chậm.' },
+      W: { id: 'assassin_w', vfxKey: 'assassin_w', nameVi: 'Bước Chân Bóng Tối', cost: 12, cooldown: 6.0, pveDmg: 7, pvpDmg: 170, desc: 'Lướt xuyên mục tiêu kèm phân thân bóng tối, miễn nhiễm 0.35s.' },
+      E: { id: 'assassin_e', vfxKey: 'assassin_e', nameVi: 'Khói Mù Ẩn Thân', cost: 16, cooldown: 8.5, pveDmg: 4, pvpDmg: 110, desc: 'Thả bom khói tím giúp lướt nhanh (+38% tốc) & miễn nhiễm chớp nhoáng.' },
+      R: { id: 'assassin_r', vfxKey: 'assassin_r', nameVi: 'Thập Tự Ảnh Trảm', cost: 55, cooldown: 10.5, pveDmg: 13, pvpDmg: 290, desc: 'Chớp sáng chém 4 nhát chữ X đỏ-đen liên hoàn nối giữa các mục tiêu.' },
+    },
+    passive: { id: 'backstab', nameVi: 'Ám Kích Sau Lưng', icon: '🗡️', desc: 'Tấn công từ sau lưng mục tiêu gây thêm +30% sát thương.' },
+  },
+
+  Paladin: {
+    id: 'Paladin',
+    style: 'melee',
+    maxHpBonus: 6,
+    speedMult: 0.98,
+    damageBonus: 1,
+    critBonus: 0.06,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0,
+    cdrMult: 1.0,
+    accent: '#fde047',
+    comboShieldOn3rd: 1,
+    meleeCombo: [
+      { fxId: 'melee/sword-slash', dmgMult: 1.1, range: 52, arcRad: 1.9, cooldown: 0.33, pushMult: 1.3, fullCircle: false },
+      { fxId: 'melee/spear-sweep', dmgMult: 1.25, range: 55, arcRad: 2.1, cooldown: 0.34, pushMult: 1.4, fullCircle: false },
+      { fxId: 'melee/spin-slash',  dmgMult: 1.65, range: 64, arcRad: Math.PI * 2, cooldown: 0.44, pushMult: 1.9, fullCircle: true, label: 'KHIÊN THÁNH!' },
+    ],
+    skills: {
+      Q: { id: 'paladin_q', vfxKey: 'paladin_q', nameVi: 'Húc Khiên Kim Cương', cost: 14, cooldown: 6.5, pveDmg: 7, pvpDmg: 155, desc: 'Lao thẳng húc khiên vàng đẩy lùi và làm Choáng kẻ địch 1.0s.' },
+      W: { id: 'paladin_w', vfxKey: 'paladin_w', nameVi: 'Phản Đòn Thánh Giáp', cost: 15, cooldown: 8.0, pveDmg: 5, pvpDmg: 120, desc: 'Bật vòng giáp 6 cạnh tạo +3 Khiên dày & đẩy văng kẻ áp sát.' },
+      E: { id: 'paladin_e', vfxKey: 'paladin_e', nameVi: 'Búa Ánh Sáng', cost: 14, cooldown: 7.0, pveDmg: 7, pvpDmg: 160, desc: 'Nện sóng sáng xuống mặt đất phía trước, hất lùi và làm chậm 2s.' },
+      R: { id: 'paladin_r', vfxKey: 'paladin_r', nameVi: 'Thánh Đường Pháo Đài', cost: 60, cooldown: 12.5, pveDmg: 9, pvpDmg: 215, desc: 'Dựng mái vòm lục giác vàng kim chặn sạch đạn địch 4.5s + Khiên cực dày.' },
+    },
+    passive: { id: 'bulwark_regen', nameVi: 'Khiên Bất Khuất', icon: '🛡️', desc: 'Đứng yên 1.5 giây tự hồi dần Khiên Thánh.' },
+  },
+
+  Mage: {
+    id: 'Mage',
+    style: 'ranged',
+    maxHpBonus: 0,
+    speedMult: 1.03,
+    damageBonus: 1,
+    critBonus: 0.12,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0.05,
+    cdrMult: 1.0,
+    accent: '#c084fc',
+    ranged: {
+      cooldown: 0.34, speed: 285, range: 235, damage: 4, pierce: 0,
+      core: '#f3e8ff', trailColor: '#c084fc', radius: 6, elementCycle: true, sound: 'artifact', hitFx: 'explosions/small-explosion',
+    },
+    skills: {
+      Q: { id: 'mage_q', vfxKey: 'mage_q', nameVi: 'Cầu Lửa Phượng Hoàng', cost: 14, cooldown: 5.5, pveDmg: 8, pvpDmg: 175, desc: 'Phóng cầu lửa đuôi phượng bay thẳng phát nổ và thiêu đốt 2.5s.' },
+      W: { id: 'mage_w', vfxKey: 'mage_w', nameVi: 'Tường Băng Pha Lê', cost: 16, cooldown: 7.5, pveDmg: 5, pvpDmg: 120, desc: 'Triệu hồi 3 trụ băng pha lê ngang trước mặt đóng băng chậm 2.5s.' },
+      E: { id: 'mage_e', vfxKey: 'mage_e', nameVi: 'Sét Dây Chuyền', cost: 16, cooldown: 6.5, pveDmg: 7, pvpDmg: 165, desc: 'Giật tia sét xanh tím zích-zắc lan sang tối đa 3 mục tiêu gần nhau.' },
+      R: { id: 'mage_r', vfxKey: 'mage_r', nameVi: 'Thiên Thạch Tinh Tú', cost: 60, cooldown: 12.0, pveDmg: 13, pvpDmg: 285, desc: 'Khai mở cổ ngữ tím và gọi thiên thạch tinh tú giáng xuống vùng chỉ định.' },
+    },
+    passive: { id: 'elemental_resonance', nameVi: 'Cộng Hưởng Nguyên Tố', icon: '🔮', desc: 'Đòn thường luân phiên Lửa (Cháy) → Điện (Giật lan) → Băng (Chậm).' },
+  },
+
+  Trapper: {
+    id: 'Trapper',
+    style: 'ranged',
+    maxHpBonus: 2,
+    speedMult: 1.07,
+    damageBonus: 0,
+    critBonus: 0.12,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0.08,
+    cdrMult: 1.0,
+    accent: '#22c55e',
+    ranged: {
+      cooldown: 0.31, speed: 320, range: 220, damage: 4, pierce: 0,
+      core: '#bbf7d0', trailColor: '#22c55e', radius: 5, slowSecOnHit: 1.3, sound: 'arrow', hitFx: 'nature/spore-burst',
+    },
+    skills: {
+      Q: { id: 'trapper_q', vfxKey: 'trapper_q', nameVi: 'Bẫy Kẹp Răng Cưa', cost: 12, cooldown: 6.0, pveDmg: 7, pvpDmg: 165, desc: 'Gài bẫy thép răng cưa (tối đa 3), kẻ địch dẫm vào bị Trói 1.5s.' },
+      W: { id: 'trapper_w', vfxKey: 'trapper_w', nameVi: 'Đạn Đinh Rải Thảm', cost: 14, cooldown: 6.5, pveDmg: 5, pvpDmg: 125, desc: 'Rải thảm 5 chông sắt hình quạt làm chậm & gây sát thương khi bước qua.' },
+      E: { id: 'trapper_e', vfxKey: 'trapper_e', nameVi: 'Dây Móc Kéo', cost: 14, cooldown: 7.0, pveDmg: 6, pvpDmg: 145, desc: 'Phóng dây móc xích kéo bản thân lướt nhanh về hướng nhắm & gây dmg.' },
+      R: { id: 'trapper_r', vfxKey: 'trapper_r', nameVi: 'Lưới Gai Thiên La', cost: 55, cooldown: 11.0, pveDmg: 9, pvpDmg: 225, desc: 'Bung mạng lưới gai khổng lồ trói chân toàn bộ kẻ địch trong vùng.' },
+    },
+    passive: { id: 'explosive_snare', nameVi: 'Bẫy Hậu Pháo', icon: '💥', desc: 'Bẫy cũ khi bị thay thế hoặc hết hạn sẽ tự phát nổ gây sát thương lan.' },
+  },
+
+  Alchemist: {
+    id: 'Alchemist',
+    style: 'ranged',
+    maxHpBonus: 2,
+    speedMult: 1.04,
+    damageBonus: 0,
+    critBonus: 0.08,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0,
+    cdrMult: 1.0,
+    accent: '#84cc16',
+    ranged: {
+      cooldown: 0.34, speed: 265, range: 210, damage: 4, pierce: 0,
+      core: '#d9f99d', trailColor: '#84cc16', radius: 6, acidSplash: true, sound: 'plant', hitFx: 'nature/acid-splash',
+    },
+    skills: {
+      Q: { id: 'alchemist_q', vfxKey: 'alchemist_q', nameVi: 'Bình Axit Sủi Bọt', cost: 14, cooldown: 5.5, pveDmg: 6, pvpDmg: 150, desc: 'Ném bình thủy tinh vỡ tạo vũng axit sủi bọt gắn Ăn Mòn (+20% dmg).' },
+      W: { id: 'alchemist_w', vfxKey: 'alchemist_w', nameVi: 'Khói Độc Hóa Học', cost: 16, cooldown: 7.5, pveDmg: 3, pvpDmg: 65, desc: 'Tạo đám mây khí độc tím-xanh lan rộng 4s thiêu mòn liên tục.' },
+      E: { id: 'alchemist_e', vfxKey: 'alchemist_e', nameVi: 'Thuốc Biến Dị', cost: 15, cooldown: 8.5, pveDmg: 0, pvpDmg: 0, desc: 'Uống thuốc đỏ tăng tốc đánh/chạy 4s và hồi ngay +3 HP (+80 PvP).' },
+      R: { id: 'alchemist_r', vfxKey: 'alchemist_r', nameVi: 'Đại Hồng Thủy Luyện Kim', cost: 55, cooldown: 11.5, pveDmg: 10, pvpDmg: 240, desc: 'Bùng nổ sóng chất lỏng huỳnh quang + để lại 4 vũng độc ăn mòn.' },
+    },
+    passive: { id: 'acid_corrosion', nameVi: 'Axit Ăn Mòn', icon: '☣️', desc: 'Axit gắn Ăn Mòn 3s làm mục tiêu nhận thêm +20% sát thương.' },
+  },
+
+  Cleric: {
+    id: 'Cleric',
+    style: 'ranged',
+    maxHpBonus: 4,
+    speedMult: 1.01,
+    damageBonus: 0,
+    critBonus: 0.06,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0,
+    cdrMult: 1.0,
+    accent: '#fef08a',
+    ranged: {
+      cooldown: 0.33, speed: 305, range: 225, damage: 4, pierce: 1,
+      core: '#ffffff', trailColor: '#fde047', radius: 5, healEvery3Shots: 1, sound: 'artifact', hitFx: 'holy/heal',
+    },
+    skills: {
+      Q: { id: 'cleric_q', vfxKey: 'cleric_q', nameVi: 'Tia Sáng Phán Quyết', cost: 14, cooldown: 5.5, pveDmg: 8, pvpDmg: 170, desc: 'Giáng cột ánh sáng trắng-vàng từ trời xuống vị trí nhắm.' },
+      W: { id: 'cleric_w', vfxKey: 'cleric_w', nameVi: 'Cánh Thiên Thần', cost: 16, cooldown: 7.5, pveDmg: 4, pvpDmg: 100, desc: 'Nở đôi cánh sáng hồi +4 HP (+115 PvP) & giải sạch mọi hiệu ứng xấu.' },
+      E: { id: 'cleric_e', vfxKey: 'cleric_e', nameVi: 'Vòng Xích Ánh Sáng', cost: 15, cooldown: 7.5, pveDmg: 6, pvpDmg: 145, desc: 'Triệu hồi vòng hào quang khóa chân kẻ địch trong 1.4s (1.0s PvP).' },
+      R: { id: 'cleric_r', vfxKey: 'cleric_r', nameVi: 'Thánh Địa Bất Diệt', cost: 55, cooldown: 12.0, pveDmg: 8, pvpDmg: 195, desc: 'Khai mở thánh địa chữ thập 4.5s hồi máu liên tục & đốt kẻ địch.' },
+    },
+    passive: { id: 'purify_grace', nameVi: 'Thánh Quang Tịnh Hóa', icon: '🕊️', desc: 'Mỗi 3 đòn tự giải Độc/Cháy/Chậm và hồi máu.' },
+  },
+
+  Blacksmith: {
+    id: 'Blacksmith',
+    style: 'melee',
+    maxHpBonus: 5,
+    speedMult: 0.96,
+    damageBonus: 2,
+    critBonus: 0.12,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0,
+    cdrMult: 1.0,
+    accent: '#fb923c',
+    meleeCombo: [
+      { fxId: 'impacts/blunt-hit',   dmgMult: 1.2,  range: 52, arcRad: 1.85, cooldown: 0.36, pushMult: 1.7, fullCircle: false },
+      { fxId: 'melee/spear-sweep',   dmgMult: 1.35, range: 56, arcRad: 2.1,  cooldown: 0.38, pushMult: 1.9, fullCircle: false },
+      { fxId: 'impacts/ground-slam', dmgMult: 1.95, range: 68, arcRad: Math.PI * 2, cooldown: 0.49, pushMult: 2.4, fullCircle: true, label: 'PHÁ GIÁP!', shieldBreak: true },
+    ],
+    skills: {
+      Q: { id: 'blacksmith_q', vfxKey: 'blacksmith_q', nameVi: 'Ném Búa Hồi Quy', cost: 14, cooldown: 6.0, pveDmg: 6, pvpDmg: 135, desc: 'Ném búa lửa xoay tít bay ra rồi quay về tay, phá khiên cả 2 lượt.' },
+      W: { id: 'blacksmith_w', vfxKey: 'blacksmith_w', nameVi: 'Đập Đe Tỏa Nhiệt', cost: 15, cooldown: 6.5, pveDmg: 8, pvpDmg: 175, desc: 'Nện đe bắn chùm tia lửa hàn hình nón phá khiên & gây Cháy 2.5s.' },
+      E: { id: 'blacksmith_e', vfxKey: 'blacksmith_e', nameVi: 'Rèn Giáp Sắt Nóng', cost: 16, cooldown: 8.5, pveDmg: 5, pvpDmg: 125, desc: 'Bọc vòng xích sắt đỏ rực quanh thân nhận +3 Khiên & thiêu địch gần.' },
+      R: { id: 'blacksmith_r', vfxKey: 'blacksmith_r', nameVi: 'Lò Rèn Dung Nham', cost: 60, cooldown: 12.0, pveDmg: 12, pvpDmg: 275, desc: 'Nứt rãnh dung nham phun trào + cột lửa làm Choáng 1.0s & phá khiên.' },
+    },
+    passive: { id: 'armor_breaker', nameVi: 'Búa Tạ Phá Khiên', icon: '⚒️', desc: 'Đòn thứ 3 và kỹ năng Búa xuyên đỡ đòn & gây ×2 sát thương lên Khiên.' },
+  },
+
+  Bard: {
+    id: 'Bard',
+    style: 'ranged',
+    maxHpBonus: 2,
+    speedMult: 1.12,
+    damageBonus: 0,
+    critBonus: 0.12,
+    goldMult: 1.1,
+    expMult: 1.25,
+    dodgeChance: 0.10,
+    cdrMult: 0.92,
+    accent: '#f472b6',
+    ranged: {
+      cooldown: 0.29, speed: 315, range: 225, damage: 4, pierce: 2,
+      core: '#fbcfe8', trailColor: '#f472b6', radius: 6, sound: 'harvest', hitFx: 'impacts/hit-spark',
+    },
+    skills: {
+      Q: { id: 'bard_q', vfxKey: 'bard_q', nameVi: 'Sóng Âm Nốt Nhạc', cost: 12, cooldown: 4.8, pveDmg: 6, pvpDmg: 145, desc: 'Phóng 3 nốt nhạc hồng-tím bay uốn lượn xuyên mục tiêu.' },
+      W: { id: 'bard_w', vfxKey: 'bard_w', nameVi: 'Điệu Nhảy Tăng Tốc', cost: 14, cooldown: 7.0, pveDmg: 0, pvpDmg: 0, desc: 'Xoay vòng khuông nhạc dưới chân tăng +38% tốc chạy/đánh 4.5s + hồi +2 HP.' },
+      E: { id: 'bard_e', vfxKey: 'bard_e', nameVi: 'Hợp Âm Dội Ngược', cost: 14, cooldown: 6.5, pveDmg: 6, pvpDmg: 140, desc: 'Bung vòng sóng âm đồng tâm đẩy văng kẻ áp sát và làm chậm 1.8s.' },
+      R: { id: 'bard_r', vfxKey: 'bard_r', nameVi: 'Đại Giao Hưởng Vũ Trụ', cost: 50, cooldown: 11.0, pveDmg: 10, pvpDmg: 240, desc: 'Phát vòng equalizer đa sắc 3 nhịp + mưa nốt nhạc hồi máu & tăng tốc.' },
+    },
+    passive: { id: 'harmonic_tempo', nameVi: 'Nhịp Nhạc Du Dương', icon: '🎼', desc: 'Giảm 8% hồi chiêu mọi kỹ năng & mỗi đòn trúng thứ 4 hồi +3 Linh Hồn.' },
+  },
+
+  Gundam: {
+    id: 'Gundam',
+    style: 'ranged',
+    maxHpBonus: 5,
+    speedMult: 1.07,
+    damageBonus: 1,
+    critBonus: 0.14,
+    goldMult: 1.0,
+    expMult: 1.0,
+    dodgeChance: 0.06,
+    cdrMult: 1.0,
+    accent: '#38bdf8',
+    ranged: {
+      cooldown: 0.29, speed: 365, range: 245, damage: 4, pierce: 1,
+      core: '#e0f2fe', trailColor: '#38bdf8', radius: 5, beamSlashEvery3Shots: true, sound: 'arrow', hitFx: 'impacts/crit-hit',
+    },
+    skills: {
+      Q: { id: 'gundam_q', vfxKey: 'gundam_q', nameVi: 'Súng Beam Xung Kích', cost: 14, cooldown: 5.0, pveDmg: 8, pvpDmg: 170, desc: 'Khai hỏa chùm tia plasma xanh dương xuyên thẳng tức thời cực xa.' },
+      W: { id: 'gundam_w', vfxKey: 'gundam_w', nameVi: 'Tên Lửa Dẫn Đường', cost: 16, cooldown: 6.5, pveDmg: 4, pvpDmg: 75, desc: 'Phóng 3 tên lửa vệt khói trắng tự động bẻ lái bám đuổi mục tiêu.' },
+      E: { id: 'gundam_e', vfxKey: 'gundam_e', nameVi: 'Đẩy Phản Lực Thruster', cost: 15, cooldown: 7.0, pveDmg: 6, pvpDmg: 150, desc: 'Phụt lửa phản lực xanh lướt nhanh + quét kiếm Beam 360° & +1 Khiên.' },
+      R: { id: 'gundam_r', vfxKey: 'gundam_r', nameVi: 'Pháo Laser Overdrive', cost: 65, cooldown: 13.0, pveDmg: 10, pvpDmg: 225, desc: 'Bật giáp lục giác & quét 8 chùm laser cầu vồng năng lượng vòng tròn.' },
+    },
+    passive: { id: 'gn_reactor', nameVi: 'Lõi Khiên GN', icon: '🤖', desc: 'Mỗi 5 phát bắn trúng tự nạp +1 Khiên Năng Lượng (+25 Khiên PvP).' },
+  },
+};
+
+export function getRoleCombatKit(roleId) {
+  const base = ROLE_COMBAT_KITS[roleId] || ROLE_COMBAT_KITS.Farmer;
+  const meta = ROLES[roleId] || ROLES.Farmer;
+  const ult = ROLE_ULTIMATES[roleId] || ROLE_ULTIMATES.Farmer;
+  return {
+    ...base,
+    skillQ: base.skills.Q,
+    ultCost: base.skills.R.cost,
+    ultCd: base.skills.R.cooldown,
+    ultKind: base.skills.R.id,
+    meta,
+    ult: { ...ult, skillName: base.skills.R.nameVi, desc: base.skills.R.desc },
+  };
+}

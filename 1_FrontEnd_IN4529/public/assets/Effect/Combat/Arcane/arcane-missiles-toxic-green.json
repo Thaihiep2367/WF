@@ -1,0 +1,1509 @@
+{
+  "frames": [
+    {
+      "filename": "arcane-missiles-3633c216 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 1",
+      "frame": {
+        "x": 240,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 2",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 3",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 4",
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 5",
+      "frame": {
+        "x": 1200,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 6",
+      "frame": {
+        "x": 0,
+        "y": 116,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 7",
+      "frame": {
+        "x": 240,
+        "y": 116,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 8",
+      "frame": {
+        "x": 480,
+        "y": 116,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 9",
+      "frame": {
+        "x": 720,
+        "y": 116,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 10",
+      "frame": {
+        "x": 960,
+        "y": 116,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 11",
+      "frame": {
+        "x": 1200,
+        "y": 116,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 12",
+      "frame": {
+        "x": 0,
+        "y": 232,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 13",
+      "frame": {
+        "x": 240,
+        "y": 232,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 14",
+      "frame": {
+        "x": 480,
+        "y": 232,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 15",
+      "frame": {
+        "x": 720,
+        "y": 232,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 16",
+      "frame": {
+        "x": 960,
+        "y": 232,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 17",
+      "frame": {
+        "x": 1200,
+        "y": 232,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 18",
+      "frame": {
+        "x": 0,
+        "y": 348,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 19",
+      "frame": {
+        "x": 240,
+        "y": 348,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 20",
+      "frame": {
+        "x": 480,
+        "y": 348,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 21",
+      "frame": {
+        "x": 720,
+        "y": 348,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 22",
+      "frame": {
+        "x": 960,
+        "y": 348,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 23",
+      "frame": {
+        "x": 1200,
+        "y": 348,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 24",
+      "frame": {
+        "x": 0,
+        "y": 464,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 25",
+      "frame": {
+        "x": 240,
+        "y": 464,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 26",
+      "frame": {
+        "x": 480,
+        "y": 464,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 27",
+      "frame": {
+        "x": 720,
+        "y": 464,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 28",
+      "frame": {
+        "x": 960,
+        "y": 464,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 29",
+      "frame": {
+        "x": 1200,
+        "y": 464,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 30",
+      "frame": {
+        "x": 0,
+        "y": 580,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 31",
+      "frame": {
+        "x": 240,
+        "y": 580,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 32",
+      "frame": {
+        "x": 480,
+        "y": 580,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 33",
+      "frame": {
+        "x": 720,
+        "y": 580,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 34",
+      "frame": {
+        "x": 960,
+        "y": 580,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 35",
+      "frame": {
+        "x": 1200,
+        "y": 580,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 36",
+      "frame": {
+        "x": 0,
+        "y": 696,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 37",
+      "frame": {
+        "x": 240,
+        "y": 696,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 38",
+      "frame": {
+        "x": 480,
+        "y": 696,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 39",
+      "frame": {
+        "x": 720,
+        "y": 696,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 40",
+      "frame": {
+        "x": 960,
+        "y": 696,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 41",
+      "frame": {
+        "x": 1200,
+        "y": 696,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 42",
+      "frame": {
+        "x": 0,
+        "y": 812,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 43",
+      "frame": {
+        "x": 240,
+        "y": 812,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 44",
+      "frame": {
+        "x": 480,
+        "y": 812,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 45",
+      "frame": {
+        "x": 720,
+        "y": 812,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 46",
+      "frame": {
+        "x": 960,
+        "y": 812,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 47",
+      "frame": {
+        "x": 1200,
+        "y": 812,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 48",
+      "frame": {
+        "x": 0,
+        "y": 928,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 49",
+      "frame": {
+        "x": 240,
+        "y": 928,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 50",
+      "frame": {
+        "x": 480,
+        "y": 928,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 51",
+      "frame": {
+        "x": 720,
+        "y": 928,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 52",
+      "frame": {
+        "x": 960,
+        "y": 928,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    },
+    {
+      "filename": "arcane-missiles-3633c216 53",
+      "frame": {
+        "x": 1200,
+        "y": 928,
+        "w": 240,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 116
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://pixelfx.io",
+    "version": "1",
+    "image": "arcane-missiles-3633c216.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1440,
+      "h": 1044
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "arcane-missiles",
+        "from": 0,
+        "to": 53,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "arcane/arcane-missiles",
+      "name": "Arcane missiles",
+      "fps": 30,
+      "loop": false,
+      "frames": 54,
+      "frameSize": [
+        240,
+        116
+      ],
+      "pivot": [
+        26,
+        88
+      ],
+      "columns": 6,
+      "options": {
+        "palette": [
+          "#0d1a0c",
+          "#173a14",
+          "#265e18",
+          "#3f8a1e",
+          "#3f8a1e",
+          "#6cb82a",
+          "#a8e04a",
+          "#e0ff8a"
+        ]
+      },
+      "act": {
+        "windup": 0.52,
+        "recovery": 0,
+        "onBody": false,
+        "targets": [
+          152
+        ],
+        "hits": [
+          {
+            "t": 0.77,
+            "freeze": 0.02,
+            "shake": 0,
+            "amp": 0,
+            "push": 0.7
+          },
+          {
+            "t": 0.85,
+            "freeze": 0.02,
+            "shake": 0,
+            "amp": 0,
+            "push": 0.7
+          },
+          {
+            "t": 0.95,
+            "freeze": 0.02,
+            "shake": 0,
+            "amp": 0,
+            "push": 0.7
+          },
+          {
+            "t": 1.08,
+            "freeze": 0.02,
+            "shake": 0,
+            "amp": 0,
+            "push": 0.7
+          },
+          {
+            "t": 1.2,
+            "freeze": 0.07,
+            "shake": 0.14,
+            "amp": 1,
+            "push": 1.4
+          }
+        ],
+        "poses": [
+          {
+            "t": -0.52,
+            "how": "smooth",
+            "pose": {
+              "crouch": 3,
+              "fx": 11,
+              "fy": -21,
+              "bx": 9,
+              "by": -21,
+              "ffx": 7,
+              "fbx": -7,
+              "x": -3
+            }
+          },
+          {
+            "t": -0.24,
+            "how": "smooth",
+            "pose": {
+              "crouch": 4,
+              "fx": 6,
+              "fy": -24,
+              "bx": 8,
+              "by": -24,
+              "ffx": 9,
+              "fbx": -7,
+              "x": -3,
+              "lean": -2
+            }
+          },
+          {
+            "t": 0,
+            "how": "smooth",
+            "pose": {
+              "crouch": 5,
+              "fx": 6,
+              "fy": -24,
+              "bx": 8,
+              "by": -24,
+              "ffx": 9,
+              "fbx": -7,
+              "x": -3,
+              "lean": -2
+            }
+          },
+          {
+            "t": 0.05,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 15,
+              "fy": -26,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 2
+            }
+          },
+          {
+            "t": 0.1,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 18,
+              "fy": -24,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 4
+            }
+          },
+          {
+            "t": 0.15,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 15,
+              "fy": -26,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 2
+            }
+          },
+          {
+            "t": 0.2,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 18,
+              "fy": -24,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 4
+            }
+          },
+          {
+            "t": 0.25,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 15,
+              "fy": -26,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 2
+            }
+          },
+          {
+            "t": 0.29,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 18,
+              "fy": -24,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 4
+            }
+          },
+          {
+            "t": 0.33,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 15,
+              "fy": -26,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 2
+            }
+          },
+          {
+            "t": 0.38,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 18,
+              "fy": -24,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 4
+            }
+          },
+          {
+            "t": 0.43,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 15,
+              "fy": -26,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 2
+            }
+          },
+          {
+            "t": 0.48,
+            "how": "snap",
+            "pose": {
+              "crouch": 4,
+              "fx": 18,
+              "fy": -24,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 4
+            }
+          },
+          {
+            "t": 1.2,
+            "how": "smooth",
+            "pose": {
+              "crouch": 3,
+              "fx": 18,
+              "fy": -24,
+              "bx": -6,
+              "by": -22,
+              "ffx": 11,
+              "fbx": -9,
+              "x": -3,
+              "lean": 4
+            }
+          },
+          {
+            "t": 1.7,
+            "how": "smooth",
+            "pose": {
+              "crouch": 3,
+              "fx": 11,
+              "fy": -21,
+              "bx": 9,
+              "by": -21,
+              "ffx": 7,
+              "fbx": -7,
+              "x": -3
+            }
+          }
+        ]
+      }
+    }
+  }
+}

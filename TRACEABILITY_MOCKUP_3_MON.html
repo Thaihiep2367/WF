@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<!-- ============================================================================
+     [TÀI LIỆU TRUY VẾT LIÊN KẾT 3 MÔN HỌC — WORD FARM PIXEL 2D (Pixel2DST)]
+     Sidebar chọn từng tác vụ -> Content hiển thị chính xác đường đi từ:
+     Môn 1 FrontEnd (file, số dòng) -> Môn 3 BackEnd API -> Môn 2 OOP C# -> PostgreSQL!
+     ============================================================================ -->
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Farm Pixel 2D — Bản Mockup Truy Vết Luồng 3 Môn (IN4529 • IN4211 • IN4533)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'VT323', monospace;
+      background: #23150c;
+      color: #381e0e;
+      height: 100vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+    }
+    .sidebar {
+      background: #3b2313;
+      border-right: 4px solid #c98a4b;
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      overflow-y: auto;
+    }
+    .sidebar h1 {
+      font-family: 'Silkscreen', monospace;
+      font-size: 14px;
+      color: #ffd54f;
+      padding-bottom: 10px;
+      border-bottom: 2px dashed #8b552b;
+      line-height: 1.4;
+    }
+    .nav-btn {
+      text-align: left;
+      padding: 9px 11px;
+      background: #5c371e;
+      color: #f6dfba;
+      border: 2px solid #8b552b;
+      font-family: 'VT323', monospace;
+      font-size: 19px;
+      cursor: pointer;
+      transition: transform 0.1s, background 0.12s;
+    }
+    .nav-btn:hover { background: #7a4b29; transform: translateX(4px); }
+    .nav-btn.active {
+      background: #f6dfba;
+      color: #381e0e;
+      border-color: #ffd54f;
+      font-weight: 700;
+      box-shadow: 4px 0 0 #ffd54f;
+    }
+    .content {
+      background: #f6dfba;
+      padding: 20px 26px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .title-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid #4b2d18;
+      padding-bottom: 10px;
+    }
+    .title-bar h2 { font-family: 'Silkscreen', monospace; font-size: 18px; color: #4b2d18; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      font-family: 'Silkscreen', monospace;
+      font-size: 11px;
+      border: 2px solid #381e0e;
+      color: #fff;
+    }
+    .b-fe { background: #2d88d8; }
+    .b-be { background: #d97706; }
+    .b-oop { background: #2fa34b; }
+    .b-db { background: #8b46d6; }
+    .flow-card {
+      background: #fff6e0;
+      border: 3px solid #4b2d18;
+      box-shadow: 4px 4px 0 rgba(75,45,24,0.35);
+      padding: 13px 16px;
+    }
+    .flow-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .file-pill {
+      background: #381e0e;
+      color: #ffd54f;
+      padding: 2px 8px;
+      font-size: 17px;
+      font-family: Consolas, monospace;
+    }
+    .explain { font-size: 20px; line-height: 1.4; margin-bottom: 8px; }
+    pre {
+      background: #23150c;
+      color: #f6dfba;
+      padding: 10px 12px;
+      border: 2px solid #8b552b;
+      font-family: Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.5;
+      overflow-x: auto;
+    }
+    .arrow-down { text-align: center; font-family: 'Silkscreen', monospace; font-size: 13px; color: #8b552b; }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <h1>WORD FARM PIXEL 2D<br/>TRUY VẾT 3 MÔN HỌC</h1>
+    <div id="nav-list" style="display:flex;flex-direction:column;gap:7px;"></div>
+  </aside>
+
+  <main class="content" id="content-area"></main>
+
+  <script>
+    // Danh sách 9 luồng tương tác chi tiết — 100% dẫn chiếu ĐÚNG FILE & ĐÚNG SỐ DÒNG THẬT!
+    const FLOWS = [
+      {
+        id: 'move_w',
+        title: '1. Nhấn phím W (Đi tới trên Nông Trại 2.5D)',
+        summary: 'Minh họa trọn vẹn luồng khi người chơi nhấn phím W: FrontEnd bắt sự kiện & vẽ 60fps -> gọi Axios PUT -> BackEnd Controller -> OOP HeroProfile.UpdatePosition() -> PostgreSQL hero_profiles.',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END (IN4529)', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/App.jsx — Dòng 142–198 (L177: phím W)',
+            explain: 'Bắt phím W trong sự kiện keydown, giảm dy -= 1 mỗi frame 60fps, kiểm tra va chạm ao nước, đổi hướng sprite sang north.png và gửi vị trí lên BackEnd sau mỗi 1.8s (debounce).',
+            code: `if (ks.has('w') || ks.has('arrowup')) dy -= 1; // L177: Bắt phím W đi lên trục Y
+const ny = Math.max(3.6, Math.min(MAP_ROWS - 1.2, p.y + (dy / len) * speed * dt)); // Giữ trong biên bản đồ
+p.facing = 'north'; // Chuyển sprite sang hướng nhìn lên (Hero2D/*/rotations/north.png)
+wordFarmApi.savePosition(p.x, p.y, p.facing); // Gọi Axios PUT /api/player/position`
+          },
+          {
+            badge: 'MÔN 1: CANVAS 2.5D ENGINE', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/game/farmCanvasEngine.js — Dòng 38 & Dòng 120',
+            explain: 'Camera Zoom 3x (Tile 48px) bám theo player.x/y, vẽ bóng đổ mềm dưới chân, sắp xếp Y-sorting che khuất tự nhiên sau nhà/cây và vẽ ô vuông đỏ nhắm đất trước mặt.',
+            code: `const camY = Math.max(0, Math.min(worldH - height, player.y * TILE_SIZE - height / 2)); // Camera bám Hero
+const aim = getAimTile(player); // L120: Tính ô đất ngay trước mặt để vẽ khung nhắm màu đỏ
+drawables.sort((a, b) => a.sortY - b.sortY).forEach(d => d.draw()); // Y-sorting tạo chiều sâu 2.5D`
+          },
+          {
+            badge: 'MÔN 3: BACK-END API (IN4533)', cls: 'b-be',
+            file: '3_BackEnd_IN4533/WordFarm.API/Controllers/GameControllers.cs — Dòng 64',
+            explain: 'JWT Middleware xác thực Bearer Token trích xuất Claim "sub" (CurrentUserId), sau đó PlayerController.SavePosition() đẩy DTO sang Application Layer.',
+            code: `[HttpPut("position")] // L64: Endpoint chuẩn REST cập nhật vị trí 2.5D
+public async Task<IActionResult> SavePosition([FromBody] SavePositionDto dto, CancellationToken ct)
+{
+    await _loadout.SavePositionAsync(CurrentUserId, dto, ct); // Gọi OOP Use Case Handler
+    return Ok(new { saved = true }); // Trả HTTP 200 OK
+}`
+          },
+          {
+            badge: 'MÔN 2: OOP CLEAN ARCH (IN4211)', cls: 'b-oop',
+            file: '2_OOP_CSharp_IN4211/WordFarm.Application/UseCases/AuthAndProfileUseCases.cs — Dòng 191',
+            explain: 'Application Handler tải Entity HeroProfile qua IHeroRepository (DIP) và gọi phương thức đóng gói UpdatePosition() (private set + Math.Clamp bảo vệ biên bản đồ).',
+            code: `public async Task SavePositionAsync(Guid userId, SavePositionDto dto, CancellationToken ct) // L191
+{
+    var hero = await _heroes.GetByUserIdAsync(userId, false, ct); // Tải Aggregate Root
+    hero.UpdatePosition(dto.PosX, dto.PosY, dto.Facing);          // Encapsulation bảo vệ tọa độ
+    await _uow.SaveChangesAsync(ct);                              // Commit xuống PostgreSQL
+}`
+          },
+          {
+            badge: 'MÔN 3: POSTGRESQL DATABASE', cls: 'b-db',
+            file: '3_BackEnd_IN4533/database/01_schema_full.sql — Bảng hero_profiles',
+            explain: 'EF Core sinh câu lệnh SQL UPDATE lưu pos_x, pos_y, facing và updated_at_utc vào bảng hero_profiles để đăng nhập máy khác vẫn đứng đúng vị trí cũ!',
+            code: `UPDATE hero_profiles SET pos_x = @p0, pos_y = @p1, facing = 'north', updated_at_utc = NOW()
+WHERE user_id = @userId;`
+          }
+        ]
+      },
+      {
+        id: 'auth',
+        title: '2. Đăng Ký & Đăng Nhập Tài Khoản (PBKDF2 + JWT)',
+        summary: 'Khung Auth 100% Pixel Art -> Axios POST /api/auth/register -> Rate Limiter -> PBKDF2 có muối -> Khởi tạo 16 ô đất + 320G trong 1 ACID Transaction -> Cấp JWT + RefreshToken.',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END PIXEL UI', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/components/AuthPixelModal.jsx — Dòng 17 & wordFarmApi.js — Dòng 74, 100',
+            explain: 'Người chơi điền tài khoản/mật khẩu trên khung gỗ kem pixel -> handleSubmit gọi wordFarmApi.register() / login() qua apiClient.js (Axios).',
+            code: `const snap = mode === 'login'
+  ? await wordFarmApi.login(username, password)           // POST /api/auth/login
+  : await wordFarmApi.register(username, password, confirmPassword); // POST /api/auth/register`
+          },
+          {
+            badge: 'MÔN 3: BACK-END API & MIDDLEWARE', cls: 'b-be',
+            file: '3_BackEnd_IN4533/WordFarm.API/Controllers/GameControllers.cs — Dòng 39 & GlobalExceptionMiddleware.cs',
+            explain: 'Đi qua Rate Limiter ("auth" chống Brute-force) -> AuthController.Register() -> nếu trùng tên ném DuplicateUsernameException -> Middleware tự đổi thành HTTP 409 RFC 9457!',
+            code: `[HttpPost("register")] // L39: Trả HTTP 201 Created khi tạo tài khoản thành công
+public async Task<ActionResult<AuthResponseDto>> Register([FromBody] RegisterRequestDto req, CancellationToken ct)
+    => Created("/api/player/snapshot", await _register.HandleAsync(req, ct));`
+          },
+          {
+            badge: 'MÔN 2: OOP DOMAIN & SECURITY', cls: 'b-oop',
+            file: '2_OOP_CSharp_IN4211/WordFarm.Application/UseCases/AuthAndProfileUseCases.cs — Dòng 66 & DomainEntities.cs — Dòng 32',
+            explain: 'RegisterCommandHandler kiểm tra mật khẩu >= 8 ký tự, băm PBKDF2 100.000 vòng có muối 16-byte, gọi User.Create(), HeroProfile.CreateDefault() (Farmer, 320G) & tạo 16 FarmPlot trong 1 Transaction.',
+            code: `var user = User.Create(req.Username, _hasher.Hash(req.Password)); // DomainEntities.cs L32
+var plots = Enumerable.Range(0, 16).Select(i => FarmPlot.CreateEmpty(user.Id, i)); // Tạo đủ 16 ô đất`
+          },
+          {
+            badge: 'MÔN 3: POSTGRESQL UNIQUE INDEX', cls: 'b-db',
+            file: '3_BackEnd_IN4533/database/01_schema_full.sql — Bảng users, refresh_tokens, hero_profiles, farm_plots',
+            explain: 'Chỉ mục ux_users_username_lower đảm bảo không bao giờ trùng tên kể cả khác chữ hoa/thường (trinh_pro == TRINH_PRO).',
+            code: `CREATE UNIQUE INDEX ux_users_username_lower ON users (LOWER(username));`
+          }
+        ]
+      },
+      {
+        id: 'farm',
+        title: '3. Cuốc Đất, Gieo Hạt, Tưới & Thu Hoạch (16 Ô Đất + Học Từ)',
+        summary: 'Nhấn Space/E trên ô đất đỏ -> State Machine FarmPlot (Empty -> Tilled -> Growing <-> Pest -> Harvestable) -> Chống hack giờ bằng MatureAtUtc Server -> Hiện khung học từ vựng mềm mại!',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END FARM', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/App.jsx — Dòng 84 (triggerFarmInteract) & wordFarmApi.js — Dòng 149',
+            explain: 'Lấy ô đất trước mặt bằng getAimTile(), xác định dụng cụ trên Hotbar (1–7), gọi wordFarmApi.interactPlot() và hiện Popup học từ vựng mềm mại ngay khi trồng/thu hoạch xong.',
+            code: `const res = await wordFarmApi.interactPlot(plotIdx, action, cropKey); // POST /api/farm/interact
+if (res.learningWord) setFarmVocabCard(res.learningWord); // Hiện thẻ học từ vựng mềm mại!`
+          },
+          {
+            badge: 'MÔN 3: BACK-END CONTROLLER', cls: 'b-be',
+            file: '3_BackEnd_IN4533/WordFarm.API/Controllers/GameControllers.cs — Dòng 87',
+            explain: 'FarmController.Interact() tiếp nhận hành động (till / plant / water / cure_pest / harvest) và chuyển vào FarmCommandHandler.',
+            code: `[HttpPost("interact")] // L87
+public async Task<ActionResult<FarmActionResultDto>> Interact([FromBody] FarmActionDto dto, CancellationToken ct)
+    => Ok(await _farm.HandleAsync(CurrentUserId, dto, ct));`
+          },
+          {
+            badge: 'MÔN 2: OOP STATE MACHINE (IN4211 CÂU 2)', cls: 'b-oop',
+            file: '2_OOP_CSharp_IN4211/WordFarm.Domain/Entities/DomainEntities.cs — Dòng 210, 218, 276',
+            explain: 'FarmPlot bảo vệ chặt State Machine: Till() chỉ nhận Empty; Plant() đặt MatureAtUtc theo giờ UTC của Server; Harvest() chặn tuyệt đối thu hoạch sớm (ném InvalidOperationException).',
+            code: `public void Plant(string cropKey, DateTime utcNow) { // L218
+    State = PlotState.Growing;
+    MatureAtUtc = utcNow.AddSeconds(spec.GrowSeconds); // Chống hack đồng hồ trình duyệt!
+}`
+          },
+          {
+            badge: 'MÔN 3: POSTGRESQL FARM_PLOTS', cls: 'b-db',
+            file: '3_BackEnd_IN4533/database/01_schema_full.sql — Bảng farm_plots & crop_inventories',
+            explain: 'Thu hoạch xong tự động cộng +2 quả vào crop_inventories.produce_qty — liên kết trực tiếp làm máu 3 ô khi vào Hang Động!',
+            code: `UPDATE crop_inventories SET produce_qty = produce_qty + 2 WHERE user_id = @uid AND crop_key = @crop;`
+          }
+        ]
+      },
+      {
+        id: 'shop',
+        title: '4. Mua 24 Vật Phẩm Tier D→SS tại Shop (Khóa Dòng FOR UPDATE)',
+        summary: 'Mở Chợ Quê -> Hover xem kỹ năng tiếng Anh -> Mua vật phẩm -> PostgreSQL SELECT ... FOR UPDATE chống Race Condition khi bấm mua liên thanh!',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END SHOP', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/components/ShopPixelModal.jsx & wordFarmApi.js — Dòng 233',
+            explain: 'Hiển thị 24 món chia 3 trang (8 món/trang — KHÔNG SCROLLBAR) với huy hiệu màu Tier D→SS, gọi POST /api/shop/buy-item.',
+            code: `await wordFarmApi.buyCombatItem('iron_bear_trap', 1); // POST /api/shop/buy-item`
+          },
+          {
+            badge: 'MÔN 3: BACK-END API', cls: 'b-be',
+            file: '3_BackEnd_IN4533/WordFarm.API/Controllers/GameControllers.cs — Dòng 106',
+            explain: 'ShopController.BuyItem() gọi ShopCommandHandler.BuyCombatItemAsync() bọc trong ACID Transaction.',
+            code: `[HttpPost("buy-item")] // L106
+public async Task<ActionResult<PlayerSnapshotDto>> BuyItem([FromBody] ShopTradeDto dto, CancellationToken ct)
+    => Ok(await _shop.BuyCombatItemAsync(CurrentUserId, dto, ct));`
+          },
+          {
+            badge: 'MÔN 2 & MÔN 3: ROW LOCKING FOR UPDATE', cls: 'b-oop',
+            file: 'FarmAndShopUseCases.cs — Dòng 142 & Repositories.cs — Dòng 38',
+            explain: 'Khóa dòng hero_profiles bằng SELECT * FROM hero_profiles WHERE user_id = @id FOR UPDATE -> gọi HeroProfile.SpendGold() (chặn âm tiền) -> cộng BackpackItem -> COMMIT!',
+            code: `// Repositories.cs L38: Khóa dòng độc quyền trên PostgreSQL thật chống Race Condition!
+return await _db.HeroProfiles
+    .FromSqlInterpolated($"SELECT * FROM hero_profiles WHERE user_id = {userId} FOR UPDATE")
+    .FirstOrDefaultAsync(ct);`
+          }
+        ]
+      },
+      {
+        id: 'loadout',
+        title: '5. Chọn 5 Role & Kiểm Tra Luật Cấm 3 Quả (Specification Pattern)',
+        summary: 'Người chơi cố lắp Bí Ngô cho Xạ Thủ hoặc Dưa Hấu cho Sát Thủ -> Specification Pattern chặn ngay và trả HTTP 422 Problem Details.',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END LOADOUT', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/components/LoadoutStageModal.jsx & wordFarmApi.js — Dòng 268',
+            explain: 'Kiểm tra tồn kho nông sản thật thu hoạch từ Nông Trại + kiểm tra nhanh trên Client rồi gửi PUT /api/player/loadout lên Server xác thực lại.',
+            code: `await wordFarmApi.equipLoadout(['carrot', 'tomato', 'pumpkin'], activeBagCodes); // PUT /api/player/loadout`
+          },
+          {
+            badge: 'MÔN 3: BACK-END CONTROLLER', cls: 'b-be',
+            file: '3_BackEnd_IN4533/WordFarm.API/Controllers/GameControllers.cs — Dòng 75',
+            explain: 'PlayerController.EquipLoadout() gọi HeroLoadoutCommandHandler.EquipLoadoutAsync(). Nếu vi phạm luật cấm -> trả HTTP 422 Unprocessable Entity.',
+            code: `[HttpPut("loadout")] // L75
+public async Task<ActionResult<PlayerSnapshotDto>> EquipLoadout([FromBody] EquipLoadoutDto dto, CancellationToken ct)
+    => Ok(await _loadout.EquipLoadoutAsync(CurrentUserId, dto, ct));`
+          },
+          {
+            badge: 'MÔN 2: SPECIFICATION PATTERN', cls: 'b-oop',
+            file: '2_OOP_CSharp_IN4211/WordFarm.Domain/Specifications/LoadoutSpecifications.cs — Dòng 27',
+            explain: 'RoleLoadoutSpecification.Validate() đóng gói trọn vẹn luật cấm của cả 5 Role và giới hạn tối đa 2 Bí Ngô cho Sát Thủ.',
+            code: `if (req.Role == HeroRole.Ranger && key == "pumpkin")
+    return (false, "ROLE_CROP_BANNED", "Xạ Thủ bị CẤM mang Bí Ngô (5 HP)!");
+if (req.Role == HeroRole.Assassin && pumpkinCount > 2)
+    return (false, "HEAVY_LOAD_EXCEEDED", "Sát Thủ chỉ được mang tối đa 2 quả Bí Ngô!");`
+          }
+        ]
+      },
+      {
+        id: 'combat',
+        title: '6. Gõ Từ Tiếng Anh + Enter Tung Chiêu 5 Role (Strategy + VFX)',
+        summary: 'Gõ thẳng A-Z hiện chữ Pixel (Letters/) -> Bấm Enter -> Đa hình IAttackStrategy (Farmer chọt giáo, Archer tên, Assassin 2 nhát, Paladin kiếm+khiên, Mage 5 hệ 20%) -> Phát hoạt ảnh Effect/Combat!',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END BATTLE ENGINE', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/components/BattleStageView.jsx — Dòng 412 (handleSubmitWord) & Dòng 260 (runMonsterTurn)',
+            explain: 'So sánh chuỗi gõ với từ vựng mục tiêu trong 60s -> phát đúng hoạt ảnh pixelfx (spear_thrust, arrow_original, double_slash, sword_gold, 5 hệ Mage) trên Canvas 60fps -> gọi runMonsterTurn() đánh tuần tự từng con cách nhau 620ms!',
+            code: `// BattleStageView.jsx L412: Kiểm tra đáp án & phát VFX riêng từng Role / 5 Hệ Pháp Sư
+spawnVfx(vfxKey, hx + 20, hy, pos.x, pos.y, 520, 120); // Chạy JSON animation thật từ Effect/Combat/
+setTimeout(() => runMonsterTurn(updated, 60), 540);   // Quái phản công tuần tự từng con!`
+          },
+          {
+            badge: 'MÔN 2: STRATEGY PATTERN & POLYMORPHISM', cls: 'b-oop',
+            file: '2_OOP_CSharp_IN4211/WordFarm.Domain/Strategies/AttackStrategies.cs — Dòng 116 & 137 + MonsterHierarchy.cs',
+            explain: 'AttackStrategyFactory.Create(role) trả đúng Strategy (đã cân bằng: Xạ Thủ +15% Crit/Cà Rốt, Sát Thủ max +1 lượt thưởng, Hộ Vệ Khiên Thánh phản 1 DMG, Pháp Sư 5 hệ 20%). Quái vật kế thừa MonsterBase ghi đè ExecuteTurn().',
+            code: `public static IAttackStrategy Create(HeroRole role) => role switch // L137
+{
+    HeroRole.Farmer => new FarmerAttackStrategy(),
+    HeroRole.Mage   => new MageElementalAttackStrategy(), // 5 hệ: Fire, Lightning, Nature, Ice, Arcane (20%/hệ)
+    ...
+};`
+          },
+          {
+            badge: 'MÔN 3: BACK-END COMPLETE BATTLE', cls: 'b-be',
+            file: '3_BackEnd_IN4533/WordFarm.API/Controllers/GameControllers.cs — Dòng 137 & BattleAndCodexUseCases.cs — Dòng 88',
+            explain: 'Khi quét sạch đợt cuối -> POST /api/battle/complete lưu battle_sessions, cộng thưởng Vàng (+25% Farmer / x2 Ring / +30G Key), mở khóa Màn kế tiếp (UnlockedStage++) và lưu tiến trình học từng từ Xanh/Đỏ xuống PostgreSQL!',
+            code: `hero.UnlockNextStage(stage.StageNumber); // Thắng màn trước mới mở màn sau (1 -> 10)
+await _vocabs.UpsertProgressAsync(userId, p.VocabId, p.IsCorrect ? VocabMastery.Mastered : VocabMastery.NeedReview);`
+          }
+        ]
+      },
+      {
+        id: 'use_item',
+        title: '7. Bấm Túi Đồ [I] & Dùng Vật Phẩm Chiến Đấu (Phím 1–6)',
+        summary: 'Mở popover 6 vật phẩm gọn gàng -> Hover xem kỹ năng tiếng Anh -> Bấm dùng trừ kho thật trên DB & phát VFX riêng (Nuke, Blizzard, Rain, Shield, Angel Revive)!',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END COMBAT BAG', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/components/BattleStageView.jsx — Dòng 530 (handleUseItem)',
+            explain: 'Gọi API trừ 1 số lượng trên Server, bung ngay hiệu ứng VFX pixelfx tương ứng trên Canvas và áp dụng kỹ năng độc nhất (VD: Piercing Arrow phá sạch Giáp Boss, Angel Wings hồi sinh 100% 3 quả).',
+            code: `await onConsumeItem(code); // POST /api/battle/use-item trừ số lượng thật trong DB
+spawnVfx(spec.vfx, hx, hy, pos.x, pos.y, 620, 125); // Phát VFX riêng của vật phẩm!`
+          },
+          {
+            badge: 'MÔN 3 & MÔN 2: CONSUME TRANSACTION', cls: 'b-be',
+            file: 'GameControllers.cs — Dòng 133 & BattleAndCodexUseCases.cs — Dòng 73',
+            explain: 'BattleController.UseItem() gọi ConsumeCombatItemAsync() bọc trong ACID Transaction, gọi BackpackItem.Consume(1) bảo vệ không bao giờ âm số lượng.',
+            code: `var item = await _heroes.GetOrCreateBackpackItemAsync(userId, code, ct);
+item.Consume(1); // Chặn Out-Of-Item ở Domain!`
+          }
+        ]
+      },
+      {
+        id: 'codex',
+        title: '8. Mở Sổ Cuốn Sách [B] Tra 100 Từ Vựng & Giải Thích Hiệu Ứng',
+        summary: 'Tab & Bookmark rìa sách phát sáng khi bấm chọn; Từ điển 100 quả phân trang nghiêm ngặt 10 từ/trang (ZERO SCROLLBAR) dùng Cache-Aside TTL 10 phút trên BackEnd!',
+        steps: [
+          {
+            badge: 'MÔN 1: FRONT-END BOOK CODEX', cls: 'b-fe',
+            file: '1_FrontEnd_IN4529/src/components/BookCodexModal.jsx — Dòng 12 (BOOKMARKS) & Dòng 47',
+            explain: '6 Bookmark rìa phải (Từ vựng, 5 Roles, Quái vật, 24 Items, Hiệu ứng Buff/Debuff, Cài đặt) bật class .active nhô ra và phát sáng. Trang từ vựng chia đúng 5 trái + 5 phải = 10 từ/trang!',
+            code: `wordFarmApi.getCodexPage(vocabPage, vocabFilter); // GET /api/codex/words?page=1&pageSize=10`
+          },
+          {
+            badge: 'MÔN 3: BACK-END CACHE-ASIDE (TTL 10 PHÚT)', cls: 'b-be',
+            file: 'GameControllers.cs — Dòng 149 & Repositories.cs — Dòng 97 (CachedVocabRepository)',
+            explain: 'CodexController gọi CachedVocabRepository.GetAllWordsAsync(): ưu tiên đọc RAM Cache-Aside (<1ms), nếu Cache Miss mới truy vấn bảng vocab_words trên PostgreSQL rồi lưu cache 10 phút.',
+            code: `if (_cache.TryGetValue(CacheKey, out List<VocabularyWord>? cached)) return cached; // Cache HIT!
+var words = await _db.VocabularyWords.AsNoTracking().OrderBy(w => w.Id).ToListAsync(ct);
+_cache.Set(CacheKey, words, TimeSpan.FromMinutes(10)); // Lưu Cache-Aside 10 phút`
+          },
+          {
+            badge: 'MÔN 2: STRICT PAGINATION', cls: 'b-oop',
+            file: '2_OOP_CSharp_IN4211/WordFarm.Application/UseCases/BattleAndCodexUseCases.cs — Dòng 137',
+            explain: 'CodexQueryHandler.GetPageAsync() khóa cứng pageSize <= 10 và ghép trạng thái học thuộc từ user_vocab_progress.',
+            code: `pageSize = Math.Clamp(pageSize, 1, 10); // Khóa cứng tối đa 10 từ/trang — chống tràn khung!`
+          }
+        ]
+      }
+    ];
+
+    const navEl = document.getElementById('nav-list');
+    const contentEl = document.getElementById('content-area');
+
+    function renderFlow(flowId) {
+      const flow = FLOWS.find(f => f.id === flowId) || FLOWS[0];
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.id === flow.id));
+
+      let html = `
+        <div class="title-bar">
+          <h2>${flow.title}</h2>
+          <div>
+            <span class="badge b-fe">IN4529 FE</span>
+            <span class="badge b-be">IN4533 BE</span>
+            <span class="badge b-oop">IN4211 OOP</span>
+          </div>
+        </div>
+        <div class="explain" style="background:#fff3d6;border:2px solid #8b552b;padding:10px 14px;">${flow.summary}</div>
+      `;
+
+      flow.steps.forEach((st, idx) => {
+        if (idx > 0) html += `<div class="arrow-down">▼ KẾT NỐI SANG TẦNG KẾ TIẾP ▼</div>`;
+        html += `
+          <div class="flow-card">
+            <div class="flow-header">
+              <span class="badge ${st.cls}">${st.badge}</span>
+              <span class="file-pill">${st.file}</span>
+            </div>
+            <div class="explain">${st.explain}</div>
+            <pre><code>${st.code.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</code></pre>
+          </div>
+        `;
+      });
+      contentEl.innerHTML = html;
+      contentEl.scrollTop = 0;
+    }
+
+    FLOWS.forEach(f => {
+      const btn = document.createElement('button');
+      btn.className = 'nav-btn';
+      btn.dataset.id = f.id;
+      btn.textContent = f.title;
+      btn.onclick = () => renderFlow(f.id);
+      navEl.appendChild(btn);
+    });
+
+    renderFlow(FLOWS[0].id);
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- [MÔN 2 - OOP C# IN4211] Tầng 2 Clean Architecture: WordFarm.Application (CHỈ phụ thuộc Domain!) -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WordFarm.Domain\WordFarm.Domain.csproj" />
+  </ItemGroup>
+</Project>

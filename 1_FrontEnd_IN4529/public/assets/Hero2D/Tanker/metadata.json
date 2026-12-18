@@ -1,0 +1,36 @@
+{
+  "group_id": "1943b244-ae73-4190-9f07-447e359ebdf2",
+  "states": [
+    {
+      "character": {
+        "id": "3aa3c735-295b-4f8e-9b99-84552c00bf0e",
+        "name": "Tanker",
+        "prompt": "chibi cute paladin tank, big head and small body, silver plate armor with gold trim, silver helmet with a small yellow crest and open face, blue gem on the chest, blue cape, brown boots, holding a large golden kite shield with a blue emblem in the left hand, shield fully visible with its full shape and not obstructed by the body or head, short sword in the right hand, simple blocky shapes, clean readable silhouette, selective outline, soft shading with hue-shifted shadows, bright saturated colors",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-05T14:38:49.153710+00:00"
+      },
+      "folder": "Tanker",
+      "frames": {
+        "rotations": {
+          "south": "Tanker/rotations/south.png",
+          "south-east": "Tanker/rotations/south-east.png",
+          "east": "Tanker/rotations/east.png",
+          "north-east": "Tanker/rotations/north-east.png",
+          "north": "Tanker/rotations/north.png",
+          "north-west": "Tanker/rotations/north-west.png",
+          "west": "Tanker/rotations/west.png",
+          "south-west": "Tanker/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-05T14:40:57.324388"
+}

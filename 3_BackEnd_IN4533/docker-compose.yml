@@ -1,0 +1,20 @@
+# [MÔN 3: BACK-END IN4533] Docker Compose chạy PostgreSQL 16 + Redis 7 thật
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: wordfarm_pixel2d_pg
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: word_farm_pixel2d
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./database/01_schema_full.sql:/docker-entrypoint-initdb.d/01_schema_full.sql
+      - ./database/02_seed_catalogs_and_100_vocab.sql:/docker-entrypoint-initdb.d/02_seed_catalogs_and_100_vocab.sql
+
+  redis:
+    image: redis:7-alpine
+    container_name: wordfarm_pixel2d_redis
+    ports:
+      - "6379:6379"

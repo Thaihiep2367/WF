@@ -1,0 +1,82 @@
+/* ============================================================================
+   [MÔN 1: FRONT-END IN4529 Chương 2] FILE 3/5: layout.css
+   Bố cục toàn màn hình 16:9 co giãn rem mượt mà + BẮT BUỘC XOAY NGANG ĐIỆN THOẠI!
+   ============================================================================ */
+.game-viewport {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;              /* Tuyệt đối không scrollbar; */
+  display: flex;
+  flex-direction: column;
+  background: #24170f;
+}
+
+/* Màn hình bắt buộc xoay ngang trên điện thoại ở chế độ dọc (Portrait Lock) */
+.rotate-landscape-overlay {
+  display: none;                 /* Ẩn khi màn hình đang ngang (Laptop/Tablet/Phone ngang); */
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #23150c;
+  color: var(--parchment-bg);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  gap: 1.2rem;
+}
+
+@media (orientation: portrait) and (max-width: 900px) {
+  .rotate-landscape-overlay {
+    display: flex !important;    /* Điện thoại cầm dọc -> Hiện khung yêu cầu xoay ngang!; */
+  }
+}
+
+.rotate-icon {
+  font-size: 4rem;
+  animation: gentleTilt 1.6s ease-in-out infinite;
+}
+
+@keyframes gentleTilt {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(90deg); }
+}
+
+/* Layout Sân Khấu Chiến Đấu: 3 Dải Ngang Cố Định (100% vừa màn hình, không cuộn) */
+.battle-screen {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 3.6rem 1fr 12.8rem; /* Top Bar sáng | Sân đấu Hang | Deck Ô chữ + Khay chữ xáo trộn; */
+  overflow: hidden;
+}
+
+.battle-topbar {
+  background: linear-gradient(180deg, var(--parchment-bg), var(--parchment-deep));
+  border-bottom: 0.25rem solid var(--wood-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  z-index: 10;
+}
+
+.battle-stage-area {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #1b130e;
+}
+
+.battle-bottom-deck {
+  background: linear-gradient(180deg, var(--parchment-bg), var(--parchment-deep));
+  border-top: 0.25rem solid var(--wood-dark);
+  display: grid;
+  grid-template-columns: 9.5rem 1fr 9.5rem; /* Trái: Túi Đồ | Giữa: Timer + Ô điền từ căn giữa | Phải: Nút ATTACK [ENTER] */
+  gap: 0.75rem;
+  padding: 0.55rem 0.9rem;
+  align-items: center;
+}

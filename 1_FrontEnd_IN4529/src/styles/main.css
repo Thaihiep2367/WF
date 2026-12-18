@@ -1,0 +1,8 @@
+/* ============================================================================
+   [MÔN 1: FRONT-END IN4529 Chương 2] FILE 5/5: main.css
+   Điểm nạp @import duy nhất kết nối 4 file CSS chuẩn giáo trình Chương 02!
+   ============================================================================ */
+@import './tokens.css';
+@import './base.css';
+@import './layout.css';
+@import './components.css';

@@ -1,0 +1,1634 @@
+{
+  "frames": [
+    {
+      "filename": "ghost-4beef295 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 1",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 2",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 3",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 4",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 5",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 6",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 7",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 8",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 9",
+      "frame": {
+        "x": 0,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 10",
+      "frame": {
+        "x": 96,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 11",
+      "frame": {
+        "x": 192,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 12",
+      "frame": {
+        "x": 288,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 13",
+      "frame": {
+        "x": 384,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 14",
+      "frame": {
+        "x": 480,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 15",
+      "frame": {
+        "x": 576,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 16",
+      "frame": {
+        "x": 672,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 17",
+      "frame": {
+        "x": 768,
+        "y": 100,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 18",
+      "frame": {
+        "x": 0,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 19",
+      "frame": {
+        "x": 96,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 20",
+      "frame": {
+        "x": 192,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 21",
+      "frame": {
+        "x": 288,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 22",
+      "frame": {
+        "x": 384,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 23",
+      "frame": {
+        "x": 480,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 24",
+      "frame": {
+        "x": 576,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 25",
+      "frame": {
+        "x": 672,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 26",
+      "frame": {
+        "x": 768,
+        "y": 200,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 27",
+      "frame": {
+        "x": 0,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 28",
+      "frame": {
+        "x": 96,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 29",
+      "frame": {
+        "x": 192,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 30",
+      "frame": {
+        "x": 288,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 31",
+      "frame": {
+        "x": 384,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 32",
+      "frame": {
+        "x": 480,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 33",
+      "frame": {
+        "x": 576,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 34",
+      "frame": {
+        "x": 672,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 35",
+      "frame": {
+        "x": 768,
+        "y": 300,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 36",
+      "frame": {
+        "x": 0,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 37",
+      "frame": {
+        "x": 96,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 38",
+      "frame": {
+        "x": 192,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 39",
+      "frame": {
+        "x": 288,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 40",
+      "frame": {
+        "x": 384,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 41",
+      "frame": {
+        "x": 480,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 42",
+      "frame": {
+        "x": 576,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 43",
+      "frame": {
+        "x": 672,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 44",
+      "frame": {
+        "x": 768,
+        "y": 400,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 45",
+      "frame": {
+        "x": 0,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 46",
+      "frame": {
+        "x": 96,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 47",
+      "frame": {
+        "x": 192,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 48",
+      "frame": {
+        "x": 288,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 49",
+      "frame": {
+        "x": 384,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 50",
+      "frame": {
+        "x": 480,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 51",
+      "frame": {
+        "x": 576,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 52",
+      "frame": {
+        "x": 672,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 53",
+      "frame": {
+        "x": 768,
+        "y": 500,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 54",
+      "frame": {
+        "x": 0,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 55",
+      "frame": {
+        "x": 96,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 56",
+      "frame": {
+        "x": 192,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 57",
+      "frame": {
+        "x": 288,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 58",
+      "frame": {
+        "x": 384,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 59",
+      "frame": {
+        "x": 480,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 60",
+      "frame": {
+        "x": 576,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 61",
+      "frame": {
+        "x": 672,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 62",
+      "frame": {
+        "x": 768,
+        "y": 600,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 63",
+      "frame": {
+        "x": 0,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 64",
+      "frame": {
+        "x": 96,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 65",
+      "frame": {
+        "x": 192,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 66",
+      "frame": {
+        "x": 288,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 67",
+      "frame": {
+        "x": 384,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 68",
+      "frame": {
+        "x": 480,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 69",
+      "frame": {
+        "x": 576,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 70",
+      "frame": {
+        "x": 672,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    },
+    {
+      "filename": "ghost-4beef295 71",
+      "frame": {
+        "x": 768,
+        "y": 700,
+        "w": 96,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 100
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://pixelfx.io",
+    "version": "1",
+    "image": "ghost-4beef295.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 864,
+      "h": 800
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "ghost",
+        "from": 0,
+        "to": 71,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "critters/ghost",
+      "name": "Ghost",
+      "fps": 30,
+      "loop": true,
+      "frames": 72,
+      "frameSize": [
+        96,
+        100
+      ],
+      "pivot": [
+        48,
+        90
+      ],
+      "columns": 9,
+      "options": {
+        "palette": [
+          "#1a0516",
+          "#3d0a33",
+          "#701560",
+          "#f53cd1",
+          "#ff86e6",
+          "#ffd2f6",
+          "#ffffff"
+        ]
+      }
+    }
+  }
+}

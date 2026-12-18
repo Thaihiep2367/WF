@@ -1,0 +1,38 @@
+{
+    "export_version":  "3.1",
+    "states":  [
+                   {
+                       "frames":  {
+                                      "rotations":  {
+                                                        "south-west":  "Bard/rotations/south-west.png",
+                                                        "east":  "Bard/rotations/east.png",
+                                                        "north-east":  "Bard/rotations/north-east.png",
+                                                        "north-west":  "Bard/rotations/north-west.png",
+                                                        "north":  "Bard/rotations/north.png",
+                                                        "south":  "Bard/rotations/south.png",
+                                                        "west":  "Bard/rotations/west.png",
+                                                        "south-east":  "Bard/rotations/south-east.png"
+                                                    },
+                                      "animations":  {
+
+                                                     }
+                                  },
+                       "folder":  "Bard",
+                       "character":  {
+                                         "size":  {
+                                                      "height":  32,
+                                                      "width":  32
+                                                  },
+                                         "id":  "215d5391-2a12-4a9c-833d-31b2cb458623",
+                                         "created_at":  "2026-12-08T07:17:36.568140+00:00",
+                                         "view":  "low top-down",
+                                         "name":  "Bard",
+                                         "template_id":  "mannequin",
+                                         "prompt":  "chibi cute bard, big head and small body, colorful feathered cap, red and yellow tunic, brown boots, wooden lute slung on the back or held in hand, lute fully visible and not obstructed by the body or head, simple blocky shapes, clean readable silhouette, selective outline, soft shading with hue-shifted shadows, bright saturated colors",
+                                         "directions":  8
+                                     }
+                   }
+               ],
+    "export_date":  "2026-12-08T07:17:36.569141",
+    "group_id":  "88a5d555-7056-4c20-9b3a-04c2be6e81f1"
+}

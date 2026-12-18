@@ -1,0 +1,36 @@
+{
+  "group_id": "e9eadeaa-31ae-4039-af17-f9d0f1259ac9",
+  "states": [
+    {
+      "character": {
+        "id": "9307726e-77c7-45bd-890f-a62c42ac9219",
+        "name": "Assasin",
+        "prompt": "chibi cute assassin, big head and small body, dark charcoal hooded tunic, wide dark hat or hood shadowing the eyes with glowing purple eyes, red scarf covering the lower face, red belt, black boots, holding a short silver dagger in the left hand with the arm extended forward, dagger fully visible with its full blade and not obstructed by the body or head, simple blocky shapes, clean readable silhouette, selective outline, soft shading with hue-shifted shadows, saturated accent colors",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-05T14:32:17.958408+00:00"
+      },
+      "folder": "Assasin",
+      "frames": {
+        "rotations": {
+          "south": "Assasin/rotations/south.png",
+          "south-east": "Assasin/rotations/south-east.png",
+          "east": "Assasin/rotations/east.png",
+          "north-east": "Assasin/rotations/north-east.png",
+          "north": "Assasin/rotations/north.png",
+          "north-west": "Assasin/rotations/north-west.png",
+          "west": "Assasin/rotations/west.png",
+          "south-west": "Assasin/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-05T14:36:38.567483"
+}

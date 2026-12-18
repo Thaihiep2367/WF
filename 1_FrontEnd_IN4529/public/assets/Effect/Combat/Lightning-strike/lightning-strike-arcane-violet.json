@@ -1,0 +1,2053 @@
+{
+  "frames": [
+    {
+      "filename": "lightning-strike-c98761e0 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 1",
+      "frame": {
+        "x": 240,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 2",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 3",
+      "frame": {
+        "x": 720,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 4",
+      "frame": {
+        "x": 960,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 5",
+      "frame": {
+        "x": 1200,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 6",
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 7",
+      "frame": {
+        "x": 1680,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 8",
+      "frame": {
+        "x": 1920,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 9",
+      "frame": {
+        "x": 2160,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 10",
+      "frame": {
+        "x": 2400,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 11",
+      "frame": {
+        "x": 0,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 12",
+      "frame": {
+        "x": 240,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 13",
+      "frame": {
+        "x": 480,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 14",
+      "frame": {
+        "x": 720,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 15",
+      "frame": {
+        "x": 960,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 16",
+      "frame": {
+        "x": 1200,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 17",
+      "frame": {
+        "x": 1440,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 18",
+      "frame": {
+        "x": 1680,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 19",
+      "frame": {
+        "x": 1920,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 20",
+      "frame": {
+        "x": 2160,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 21",
+      "frame": {
+        "x": 2400,
+        "y": 264,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 22",
+      "frame": {
+        "x": 0,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 23",
+      "frame": {
+        "x": 240,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 24",
+      "frame": {
+        "x": 480,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 25",
+      "frame": {
+        "x": 720,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 26",
+      "frame": {
+        "x": 960,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 27",
+      "frame": {
+        "x": 1200,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 28",
+      "frame": {
+        "x": 1440,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 29",
+      "frame": {
+        "x": 1680,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 30",
+      "frame": {
+        "x": 1920,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 31",
+      "frame": {
+        "x": 2160,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 32",
+      "frame": {
+        "x": 2400,
+        "y": 528,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 33",
+      "frame": {
+        "x": 0,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 34",
+      "frame": {
+        "x": 240,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 35",
+      "frame": {
+        "x": 480,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 36",
+      "frame": {
+        "x": 720,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 37",
+      "frame": {
+        "x": 960,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 38",
+      "frame": {
+        "x": 1200,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 39",
+      "frame": {
+        "x": 1440,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 40",
+      "frame": {
+        "x": 1680,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 41",
+      "frame": {
+        "x": 1920,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 42",
+      "frame": {
+        "x": 2160,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 43",
+      "frame": {
+        "x": 2400,
+        "y": 792,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 44",
+      "frame": {
+        "x": 0,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 45",
+      "frame": {
+        "x": 240,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 46",
+      "frame": {
+        "x": 480,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 47",
+      "frame": {
+        "x": 720,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 48",
+      "frame": {
+        "x": 960,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 49",
+      "frame": {
+        "x": 1200,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 50",
+      "frame": {
+        "x": 1440,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 51",
+      "frame": {
+        "x": 1680,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 52",
+      "frame": {
+        "x": 1920,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 53",
+      "frame": {
+        "x": 2160,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 54",
+      "frame": {
+        "x": 2400,
+        "y": 1056,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 55",
+      "frame": {
+        "x": 0,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 56",
+      "frame": {
+        "x": 240,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 57",
+      "frame": {
+        "x": 480,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 58",
+      "frame": {
+        "x": 720,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 59",
+      "frame": {
+        "x": 960,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 60",
+      "frame": {
+        "x": 1200,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 61",
+      "frame": {
+        "x": 1440,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 62",
+      "frame": {
+        "x": 1680,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 63",
+      "frame": {
+        "x": 1920,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 64",
+      "frame": {
+        "x": 2160,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 65",
+      "frame": {
+        "x": 2400,
+        "y": 1320,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 66",
+      "frame": {
+        "x": 0,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 67",
+      "frame": {
+        "x": 240,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 68",
+      "frame": {
+        "x": 480,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 69",
+      "frame": {
+        "x": 720,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 70",
+      "frame": {
+        "x": 960,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 71",
+      "frame": {
+        "x": 1200,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 72",
+      "frame": {
+        "x": 1440,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 73",
+      "frame": {
+        "x": 1680,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 74",
+      "frame": {
+        "x": 1920,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 75",
+      "frame": {
+        "x": 2160,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 76",
+      "frame": {
+        "x": 2400,
+        "y": 1584,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 77",
+      "frame": {
+        "x": 0,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 78",
+      "frame": {
+        "x": 240,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 79",
+      "frame": {
+        "x": 480,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 80",
+      "frame": {
+        "x": 720,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 81",
+      "frame": {
+        "x": 960,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 82",
+      "frame": {
+        "x": 1200,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 83",
+      "frame": {
+        "x": 1440,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 84",
+      "frame": {
+        "x": 1680,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 85",
+      "frame": {
+        "x": 1920,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 86",
+      "frame": {
+        "x": 2160,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 87",
+      "frame": {
+        "x": 2400,
+        "y": 1848,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 88",
+      "frame": {
+        "x": 0,
+        "y": 2112,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 89",
+      "frame": {
+        "x": 240,
+        "y": 2112,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lightning-strike-c98761e0 90",
+      "frame": {
+        "x": 480,
+        "y": 2112,
+        "w": 240,
+        "h": 264
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 240,
+        "h": 264
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 264
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://pixelfx.io",
+    "version": "1",
+    "image": "lightning-strike-c98761e0.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2640,
+      "h": 2376
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "lightning-strike",
+        "from": 0,
+        "to": 90,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "lightning/lightning-strike",
+      "name": "Lightning strike",
+      "fps": 30,
+      "loop": false,
+      "frames": 91,
+      "frameSize": [
+        240,
+        264
+      ],
+      "pivot": [
+        120,
+        228
+      ],
+      "columns": 11,
+      "options": {
+        "palette": [
+          "#140a26",
+          "#2b1252",
+          "#481c88",
+          "#6b2cc0",
+          "#9a48ec",
+          "#c684ff",
+          "#ecc8ff",
+          "#ffffff"
+        ]
+      }
+    }
+  }
+}

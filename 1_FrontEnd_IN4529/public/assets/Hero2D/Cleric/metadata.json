@@ -1,0 +1,119 @@
+{
+  "group_id": "134a07cf-a4a5-4e41-9703-e0066faad724",
+  "states": [
+    {
+      "character": {
+        "id": "f5a759b0-9532-43af-b3c4-057420a88f90",
+        "name": "cleric",
+        "prompt": "chibi cute cleric, white and gold hooded robe, small golden holy symbol necklace, holding a wooden staff topped with a glowing gold ring",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-08T06:31:27.932615+00:00"
+      },
+      "folder": "cleric",
+      "frames": {
+        "rotations": {
+          "south": "cleric/rotations/south.png",
+          "south-east": "cleric/rotations/south-east.png",
+          "east": "cleric/rotations/east.png",
+          "north-east": "cleric/rotations/north-east.png",
+          "north": "cleric/rotations/north.png",
+          "north-west": "cleric/rotations/north-west.png",
+          "west": "cleric/rotations/west.png",
+          "south-west": "cleric/rotations/south-west.png"
+        },
+        "animations": {
+          "Walking": {
+            "north": [
+              "cleric/animations/Walking/north/frame_000.png",
+              "cleric/animations/Walking/north/frame_001.png",
+              "cleric/animations/Walking/north/frame_002.png",
+              "cleric/animations/Walking/north/frame_003.png",
+              "cleric/animations/Walking/north/frame_004.png",
+              "cleric/animations/Walking/north/frame_005.png",
+              "cleric/animations/Walking/north/frame_006.png",
+              "cleric/animations/Walking/north/frame_007.png"
+            ],
+            "east": [
+              "cleric/animations/Walking/east/frame_000.png",
+              "cleric/animations/Walking/east/frame_001.png",
+              "cleric/animations/Walking/east/frame_002.png",
+              "cleric/animations/Walking/east/frame_003.png",
+              "cleric/animations/Walking/east/frame_004.png",
+              "cleric/animations/Walking/east/frame_005.png",
+              "cleric/animations/Walking/east/frame_006.png",
+              "cleric/animations/Walking/east/frame_007.png"
+            ],
+            "west": [
+              "cleric/animations/Walking/west/frame_000.png",
+              "cleric/animations/Walking/west/frame_001.png",
+              "cleric/animations/Walking/west/frame_002.png",
+              "cleric/animations/Walking/west/frame_003.png",
+              "cleric/animations/Walking/west/frame_004.png",
+              "cleric/animations/Walking/west/frame_005.png",
+              "cleric/animations/Walking/west/frame_006.png",
+              "cleric/animations/Walking/west/frame_007.png"
+            ],
+            "north-west": [
+              "cleric/animations/Walking/north-west/frame_000.png",
+              "cleric/animations/Walking/north-west/frame_001.png",
+              "cleric/animations/Walking/north-west/frame_002.png",
+              "cleric/animations/Walking/north-west/frame_003.png",
+              "cleric/animations/Walking/north-west/frame_004.png",
+              "cleric/animations/Walking/north-west/frame_005.png",
+              "cleric/animations/Walking/north-west/frame_006.png",
+              "cleric/animations/Walking/north-west/frame_007.png"
+            ],
+            "north-east": [
+              "cleric/animations/Walking/north-east/frame_000.png",
+              "cleric/animations/Walking/north-east/frame_001.png",
+              "cleric/animations/Walking/north-east/frame_002.png",
+              "cleric/animations/Walking/north-east/frame_003.png",
+              "cleric/animations/Walking/north-east/frame_004.png",
+              "cleric/animations/Walking/north-east/frame_005.png",
+              "cleric/animations/Walking/north-east/frame_006.png",
+              "cleric/animations/Walking/north-east/frame_007.png"
+            ],
+            "south-east": [
+              "cleric/animations/Walking/south-east/frame_000.png",
+              "cleric/animations/Walking/south-east/frame_001.png",
+              "cleric/animations/Walking/south-east/frame_002.png",
+              "cleric/animations/Walking/south-east/frame_003.png",
+              "cleric/animations/Walking/south-east/frame_004.png",
+              "cleric/animations/Walking/south-east/frame_005.png",
+              "cleric/animations/Walking/south-east/frame_006.png",
+              "cleric/animations/Walking/south-east/frame_007.png"
+            ],
+            "south": [
+              "cleric/animations/Walking/south/frame_000.png",
+              "cleric/animations/Walking/south/frame_001.png",
+              "cleric/animations/Walking/south/frame_002.png",
+              "cleric/animations/Walking/south/frame_003.png",
+              "cleric/animations/Walking/south/frame_004.png",
+              "cleric/animations/Walking/south/frame_005.png",
+              "cleric/animations/Walking/south/frame_006.png",
+              "cleric/animations/Walking/south/frame_007.png"
+            ],
+            "south-west": [
+              "cleric/animations/Walking/south-west/frame_000.png",
+              "cleric/animations/Walking/south-west/frame_001.png",
+              "cleric/animations/Walking/south-west/frame_002.png",
+              "cleric/animations/Walking/south-west/frame_003.png",
+              "cleric/animations/Walking/south-west/frame_004.png",
+              "cleric/animations/Walking/south-west/frame_005.png",
+              "cleric/animations/Walking/south-west/frame_006.png",
+              "cleric/animations/Walking/south-west/frame_007.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-08T16:55:28.809195"
+}

@@ -1,0 +1,119 @@
+{
+  "group_id": "4002eb6e-fa5f-4b9d-9017-0a85d5904f2b",
+  "states": [
+    {
+      "character": {
+        "id": "808ac590-a866-4300-8d4d-671bd6b093dc",
+        "name": "blacksmith",
+        "prompt": "chibi cute blacksmith, dark leather apron over red shirt, thick gloves, holding a large iron hammer, soot-smudged face",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-08T06:35:22.628324+00:00"
+      },
+      "folder": "blacksmith",
+      "frames": {
+        "rotations": {
+          "south": "blacksmith/rotations/south.png",
+          "south-east": "blacksmith/rotations/south-east.png",
+          "east": "blacksmith/rotations/east.png",
+          "north-east": "blacksmith/rotations/north-east.png",
+          "north": "blacksmith/rotations/north.png",
+          "north-west": "blacksmith/rotations/north-west.png",
+          "west": "blacksmith/rotations/west.png",
+          "south-west": "blacksmith/rotations/south-west.png"
+        },
+        "animations": {
+          "Walking": {
+            "east": [
+              "blacksmith/animations/Walking/east/frame_000.png",
+              "blacksmith/animations/Walking/east/frame_001.png",
+              "blacksmith/animations/Walking/east/frame_002.png",
+              "blacksmith/animations/Walking/east/frame_003.png",
+              "blacksmith/animations/Walking/east/frame_004.png",
+              "blacksmith/animations/Walking/east/frame_005.png",
+              "blacksmith/animations/Walking/east/frame_006.png",
+              "blacksmith/animations/Walking/east/frame_007.png"
+            ],
+            "south": [
+              "blacksmith/animations/Walking/south/frame_000.png",
+              "blacksmith/animations/Walking/south/frame_001.png",
+              "blacksmith/animations/Walking/south/frame_002.png",
+              "blacksmith/animations/Walking/south/frame_003.png",
+              "blacksmith/animations/Walking/south/frame_004.png",
+              "blacksmith/animations/Walking/south/frame_005.png",
+              "blacksmith/animations/Walking/south/frame_006.png",
+              "blacksmith/animations/Walking/south/frame_007.png"
+            ],
+            "north-west": [
+              "blacksmith/animations/Walking/north-west/frame_000.png",
+              "blacksmith/animations/Walking/north-west/frame_001.png",
+              "blacksmith/animations/Walking/north-west/frame_002.png",
+              "blacksmith/animations/Walking/north-west/frame_003.png",
+              "blacksmith/animations/Walking/north-west/frame_004.png",
+              "blacksmith/animations/Walking/north-west/frame_005.png",
+              "blacksmith/animations/Walking/north-west/frame_006.png",
+              "blacksmith/animations/Walking/north-west/frame_007.png"
+            ],
+            "west": [
+              "blacksmith/animations/Walking/west/frame_000.png",
+              "blacksmith/animations/Walking/west/frame_001.png",
+              "blacksmith/animations/Walking/west/frame_002.png",
+              "blacksmith/animations/Walking/west/frame_003.png",
+              "blacksmith/animations/Walking/west/frame_004.png",
+              "blacksmith/animations/Walking/west/frame_005.png",
+              "blacksmith/animations/Walking/west/frame_006.png",
+              "blacksmith/animations/Walking/west/frame_007.png"
+            ],
+            "south-west": [
+              "blacksmith/animations/Walking/south-west/frame_000.png",
+              "blacksmith/animations/Walking/south-west/frame_001.png",
+              "blacksmith/animations/Walking/south-west/frame_002.png",
+              "blacksmith/animations/Walking/south-west/frame_003.png",
+              "blacksmith/animations/Walking/south-west/frame_004.png",
+              "blacksmith/animations/Walking/south-west/frame_005.png",
+              "blacksmith/animations/Walking/south-west/frame_006.png",
+              "blacksmith/animations/Walking/south-west/frame_007.png"
+            ],
+            "south-east": [
+              "blacksmith/animations/Walking/south-east/frame_000.png",
+              "blacksmith/animations/Walking/south-east/frame_001.png",
+              "blacksmith/animations/Walking/south-east/frame_002.png",
+              "blacksmith/animations/Walking/south-east/frame_003.png",
+              "blacksmith/animations/Walking/south-east/frame_004.png",
+              "blacksmith/animations/Walking/south-east/frame_005.png",
+              "blacksmith/animations/Walking/south-east/frame_006.png",
+              "blacksmith/animations/Walking/south-east/frame_007.png"
+            ],
+            "north": [
+              "blacksmith/animations/Walking/north/frame_000.png",
+              "blacksmith/animations/Walking/north/frame_001.png",
+              "blacksmith/animations/Walking/north/frame_002.png",
+              "blacksmith/animations/Walking/north/frame_003.png",
+              "blacksmith/animations/Walking/north/frame_004.png",
+              "blacksmith/animations/Walking/north/frame_005.png",
+              "blacksmith/animations/Walking/north/frame_006.png",
+              "blacksmith/animations/Walking/north/frame_007.png"
+            ],
+            "north-east": [
+              "blacksmith/animations/Walking/north-east/frame_000.png",
+              "blacksmith/animations/Walking/north-east/frame_001.png",
+              "blacksmith/animations/Walking/north-east/frame_002.png",
+              "blacksmith/animations/Walking/north-east/frame_003.png",
+              "blacksmith/animations/Walking/north-east/frame_004.png",
+              "blacksmith/animations/Walking/north-east/frame_005.png",
+              "blacksmith/animations/Walking/north-east/frame_006.png",
+              "blacksmith/animations/Walking/north-east/frame_007.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-08T16:58:23.041901"
+}

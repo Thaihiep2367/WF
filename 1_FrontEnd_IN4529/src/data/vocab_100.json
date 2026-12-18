@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "word": "FIG",
+    "meaningVi": "Quả Sung",
+    "category": "Trái cây",
+    "clueVi": "Trái nhỏ mọc thành chùm quanh thân cây, muối chua giòn ngọt"
+  },
+  {
+    "id": 2,
+    "word": "PLUM",
+    "meaningVi": "Quả Mận Bắc",
+    "category": "Trái cây",
+    "clueVi": "Quả mận tím giòn ngọt chấm muối ớt xứ Mộc Châu"
+  },
+  {
+    "id": 3,
+    "word": "PEAR",
+    "meaningVi": "Quả Lê",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ vàng nhạt ruột trắng giòn xốp mọng nước thanh nhiệt"
+  },
+  {
+    "id": 4,
+    "word": "LIME",
+    "meaningVi": "Quả Chanh Xanh",
+    "category": "Trái cây",
+    "clueVi": "Quả tròn vỏ xanh mọng nước chua thanh vắt nước mắm"
+  },
+  {
+    "id": 5,
+    "word": "LEMON",
+    "meaningVi": "Quả Chanh Vàng",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ vàng thơm ngát vị chua dịu pha nước giải khát"
+  },
+  {
+    "id": 6,
+    "word": "APPLE",
+    "meaningVi": "Quả Táo",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ đỏ giòn ngọt thơm lừng giàu vitamin bổ dưỡng"
+  },
+  {
+    "id": 7,
+    "word": "MANGO",
+    "meaningVi": "Quả Xoài",
+    "category": "Trái cây",
+    "clueVi": "Quả nhiệt đới vỏ vàng ruột ngọt thơm hạt dẹt xứ Cát"
+  },
+  {
+    "id": 8,
+    "word": "GUAVA",
+    "meaningVi": "Quả Ổi",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ xanh ruột trắng giòn tan chấm muối ớt tuyệt ngon"
+  },
+  {
+    "id": 9,
+    "word": "MELON",
+    "meaningVi": "Dưa Lưới",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ gân lưới ruột cam thơm ngát mát lạnh giải nhiệt"
+  },
+  {
+    "id": 10,
+    "word": "PEACH",
+    "meaningVi": "Quả Đào",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ ửng hồng phủ lông tơ mịn màng thơm ngọt giòn"
+  },
+  {
+    "id": 11,
+    "word": "GRAPE",
+    "meaningVi": "Quả Nho",
+    "category": "Trái cây",
+    "clueVi": "Chùm quả tròn mọng nước tím biếc xứ nho Ninh Thuận"
+  },
+  {
+    "id": 12,
+    "word": "DATES",
+    "meaningVi": "Quả Chà Là",
+    "category": "Trái cây",
+    "clueVi": "Quả mật ngọt dẻo thơm nức tiếng xứ sa mạc"
+  },
+  {
+    "id": 13,
+    "word": "BANANA",
+    "meaningVi": "Quả Chuối",
+    "category": "Trái cây",
+    "clueVi": "Trái cong vỏ vàng thơm ngọt giàu kali bổ dưỡng"
+  },
+  {
+    "id": 14,
+    "word": "ORANGE",
+    "meaningVi": "Quả Cam",
+    "category": "Trái cây",
+    "clueVi": "Quả tròn mọng nước vắt nước ngọt mát tăng đề kháng"
+  },
+  {
+    "id": 15,
+    "word": "PAPAYA",
+    "meaningVi": "Quả Đu Đủ",
+    "category": "Trái cây",
+    "clueVi": "Quả ruột vàng cam ngọt mát chứa nhiều hạt đen"
+  },
+  {
+    "id": 16,
+    "word": "LYCHEE",
+    "meaningVi": "Quả Vải Thiều",
+    "category": "Trái cây",
+    "clueVi": "Trái vỏ đỏ sần cùi trắng trong mọng nước ngọt lịm"
+  },
+  {
+    "id": 17,
+    "word": "LONGAN",
+    "meaningVi": "Quả Nhãn",
+    "category": "Trái cây",
+    "clueVi": "Trái vỏ nâu cùi dày hạt đen ngọt ngào xứ Hưng Yên"
+  },
+  {
+    "id": 18,
+    "word": "DURIAN",
+    "meaningVi": "Sầu Riêng",
+    "category": "Trái cây",
+    "clueVi": "Vua trái cây nhiệt đới vỏ gai nhọn cơm vàng béo ngậy"
+  },
+  {
+    "id": 19,
+    "word": "POMELO",
+    "meaningVi": "Quả Bưởi",
+    "category": "Trái cây",
+    "clueVi": "Quả múi mọng tép tôm hồng thơm mát giải nhiệt"
+  },
+  {
+    "id": 20,
+    "word": "AVOCADO",
+    "meaningVi": "Quả Bơ",
+    "category": "Trái cây",
+    "clueVi": "Quả ruột vàng xanh sáp béo ngậy nức tiếng Đắk Lắk"
+  },
+  {
+    "id": 21,
+    "word": "COCONUT",
+    "meaningVi": "Quả Dừa",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ cứng nước ngọt mát lành cơm trắng béo ngậy"
+  },
+  {
+    "id": 22,
+    "word": "KUMQUAT",
+    "meaningVi": "Quả Quất",
+    "category": "Trái cây",
+    "clueVi": "Quả nhỏ vàng cam ăn cả vỏ thơm nồng trị ho"
+  },
+  {
+    "id": 23,
+    "word": "CHERRY",
+    "meaningVi": "Quả Sơ Ri",
+    "category": "Trái cây",
+    "clueVi": "Quả tròn đỏ mọng vị chua ngọt dịu xứ Gò Công"
+  },
+  {
+    "id": 24,
+    "word": "APRICOT",
+    "meaningVi": "Quả Mơ",
+    "category": "Trái cây",
+    "clueVi": "Quả chua thanh ngâm đường giải khát ngày hè oi ả"
+  },
+  {
+    "id": 25,
+    "word": "JUJUBE",
+    "meaningVi": "Táo Tàu Đỏ",
+    "category": "Trái cây",
+    "clueVi": "Quả khô ngọt dẻo hầm gà tiềm thuốc bắc bồi bổ"
+  },
+  {
+    "id": 26,
+    "word": "TAMARIND",
+    "meaningVi": "Quả Me Chua",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ nâu vị chua thanh nấu canh chua làm mứt"
+  },
+  {
+    "id": 27,
+    "word": "STARFRUIT",
+    "meaningVi": "Quả Khế Ngọt",
+    "category": "Trái cây",
+    "clueVi": "Múi khế vàng ươm mọng nước ngọt thanh dịu"
+  },
+  {
+    "id": 28,
+    "word": "RAMBUTAN",
+    "meaningVi": "Chôm Chôm",
+    "category": "Trái cây",
+    "clueVi": "Quả râu đỏ rực cùi dày giòn ngọt miệt vườn Nam Bộ"
+  },
+  {
+    "id": 29,
+    "word": "JACKFRUIT",
+    "meaningVi": "Quả Mít Mật",
+    "category": "Trái cây",
+    "clueVi": "Múi mít vàng ươm thơm lừng cả gian nhà"
+  },
+  {
+    "id": 30,
+    "word": "PERSIMMON",
+    "meaningVi": "Quả Hồng",
+    "category": "Trái cây",
+    "clueVi": "Quả giòn ngọt thơm lừng xứ sở sương mù Đà Lạt"
+  },
+  {
+    "id": 31,
+    "word": "SAPODILLA",
+    "meaningVi": "Hồng Xiêm",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ cát mịn ruột thơm ngọt đậm đà vị mật"
+  },
+  {
+    "id": 32,
+    "word": "CUSTARD",
+    "meaningVi": "Quả Mãng Cầu",
+    "category": "Trái cây",
+    "clueVi": "Quả nhiều mắt cùi trắng dai ngọt thơm mát lành"
+  },
+  {
+    "id": 33,
+    "word": "PINEAPPLE",
+    "meaningVi": "Quả Dứa Thơm",
+    "category": "Trái cây",
+    "clueVi": "Quả mắt vàng thơm lừng xào lòng xào cá nấu canh"
+  },
+  {
+    "id": 34,
+    "word": "WATERMELON",
+    "meaningVi": "Quả Dưa Hấu",
+    "category": "Trái cây",
+    "clueVi": "Quả tròn to ruột đỏ ngọt mát giải nhiệt mùa hè"
+  },
+  {
+    "id": 35,
+    "word": "STRAWBERRY",
+    "meaningVi": "Quả Dâu Tây",
+    "category": "Trái cây",
+    "clueVi": "Quả hình tim đỏ mọng lấm tấm hạt vàng xứ Đà Lạt"
+  },
+  {
+    "id": 36,
+    "word": "DRAGONFRUIT",
+    "meaningVi": "Thanh Long",
+    "category": "Trái cây",
+    "clueVi": "Quả tai xanh ruột trắng hạt đen li ti xứ Bình Thuận"
+  },
+  {
+    "id": 37,
+    "word": "MANGOSTEEN",
+    "meaningVi": "Quả Măng Cụt",
+    "category": "Trái cây",
+    "clueVi": "Nữ hoàng trái cây vỏ tím ruột trắng ngọt ngào"
+  },
+  {
+    "id": 38,
+    "word": "PASSIONFRUIT",
+    "meaningVi": "Chanh Dây",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ tím ruột vàng thơm lừng chua ngọt mát"
+  },
+  {
+    "id": 39,
+    "word": "MULBERRY",
+    "meaningVi": "Quả Dâu Tằm",
+    "category": "Trái cây",
+    "clueVi": "Quả dài chín tím đen ngâm siro giải nhiệt mát gan"
+  },
+  {
+    "id": 40,
+    "word": "TANGERINE",
+    "meaningVi": "Quả Quýt",
+    "category": "Trái cây",
+    "clueVi": "Quả vỏ mỏng dễ bóc mọng tép ngọt thanh đầu lưỡi"
+  },
+  {
+    "id": 41,
+    "word": "YAM",
+    "meaningVi": "Củ Khoai Mỡ",
+    "category": "Rau củ",
+    "clueVi": "Củ ruột tím nấu canh thịt bằm dẻo bùi ngọt mát"
+  },
+  {
+    "id": 42,
+    "word": "TARO",
+    "meaningVi": "Củ Khoai Môn",
+    "category": "Rau củ",
+    "clueVi": "Củ vỏ nâu ruột trắng tím bùi dẻo nấu canh sườn"
+  },
+  {
+    "id": 43,
+    "word": "CORN",
+    "meaningVi": "Bắp Ngô",
+    "category": "Rau củ",
+    "clueVi": "Bắp hạt vàng óng luộc thơm phức râu ngô mát ngọt"
+  },
+  {
+    "id": 44,
+    "word": "CARROT",
+    "meaningVi": "Củ Cà Rốt",
+    "category": "Rau củ",
+    "clueVi": "Củ màu cam giòn ngọt nấu súp hầm xương bổ dưỡng"
+  },
+  {
+    "id": 45,
+    "word": "POTATO",
+    "meaningVi": "Củ Khoai Tây",
+    "category": "Rau củ",
+    "clueVi": "Củ giàu tinh bột chiên giòn rụm nấu canh sườn bò"
+  },
+  {
+    "id": 46,
+    "word": "TOMATO",
+    "meaningVi": "Quả Cà Chua",
+    "category": "Rau củ",
+    "clueVi": "Quả tròn đỏ mọng nước xào nấu canh chua nêm nếm"
+  },
+  {
+    "id": 47,
+    "word": "ONION",
+    "meaningVi": "Củ Hành Tây",
+    "category": "Rau củ",
+    "clueVi": "Củ tròn bóc vỏ xào thơm cay nồng nêm canh súp"
+  },
+  {
+    "id": 48,
+    "word": "GARLIC",
+    "meaningVi": "Củ Tỏi",
+    "category": "Rau củ",
+    "clueVi": "Tép tỏi thơm lừng phi dầu xào rau muống dậy mùi"
+  },
+  {
+    "id": 49,
+    "word": "GINGER",
+    "meaningVi": "Củ Gừng",
+    "category": "Rau củ",
+    "clueVi": "Củ cay ấm nồng khử tanh cá kho trà gừng ấm bụng"
+  },
+  {
+    "id": 50,
+    "word": "RADISH",
+    "meaningVi": "Củ Cải Trắng",
+    "category": "Rau củ",
+    "clueVi": "Củ trắng muốt giòn ngọt kho thịt kho cá đậm đà"
+  },
+  {
+    "id": 51,
+    "word": "BEET",
+    "meaningVi": "Củ Dền Đỏ",
+    "category": "Rau củ",
+    "clueVi": "Củ tròn tím đỏ nấu canh súp bổ máu ngọt thanh"
+  },
+  {
+    "id": 52,
+    "word": "CABBAGE",
+    "meaningVi": "Bắp Cải",
+    "category": "Rau củ",
+    "clueVi": "Bắp lá cuộn tròn giòn ngọt luộc chấm trứng dầm mắm"
+  },
+  {
+    "id": 53,
+    "word": "SPINACH",
+    "meaningVi": "Rau Chân Vịt",
+    "category": "Rau củ",
+    "clueVi": "Rau lá xanh đậm giàu sắt nấu canh thịt bằm bùi"
+  },
+  {
+    "id": 54,
+    "word": "LETTUCE",
+    "meaningVi": "Xà Lách",
+    "category": "Rau củ",
+    "clueVi": "Rau giòn mát ăn sống trộn dầu giấm bánh xèo"
+  },
+  {
+    "id": 55,
+    "word": "KALE",
+    "meaningVi": "Cải Xoăn",
+    "category": "Rau củ",
+    "clueVi": "Rau lá xoăn xanh thẫm ép nước thanh lọc cơ thể"
+  },
+  {
+    "id": 56,
+    "word": "BOKCHOY",
+    "meaningVi": "Cải Thìa",
+    "category": "Rau củ",
+    "clueVi": "Bẹ cải hình chiếc thìa xào dầu hào giòn ngọt"
+  },
+  {
+    "id": 57,
+    "word": "PUMPKIN",
+    "meaningVi": "Quả Bí Ngô",
+    "category": "Rau củ",
+    "clueVi": "Quả vỏ dày ruột vàng cam nấu canh hầm chè bùi béo"
+  },
+  {
+    "id": 58,
+    "word": "CUCUMBER",
+    "meaningVi": "Dưa Chuột",
+    "category": "Rau củ",
+    "clueVi": "Quả giòn mát mọng nước chấm kho quẹt giải nhiệt"
+  },
+  {
+    "id": 59,
+    "word": "EGGPLANT",
+    "meaningVi": "Quả Cà Tím",
+    "category": "Rau củ",
+    "clueVi": "Quả thon tím nướng mỡ hành thơm nức mũi chấm nước mắm"
+  },
+  {
+    "id": 60,
+    "word": "ZUCCHINI",
+    "meaningVi": "Bí Ngòi",
+    "category": "Rau củ",
+    "clueVi": "Quả xanh mướt ruột giòn ngọt xào tỏi thanh mát"
+  },
+  {
+    "id": 61,
+    "word": "CHAYOTE",
+    "meaningVi": "Quả Su Su",
+    "category": "Rau củ",
+    "clueVi": "Quả vỏ khía xanh xào thịt bò giòn ngọt nước"
+  },
+  {
+    "id": 62,
+    "word": "OKRA",
+    "meaningVi": "Đậu Bắp",
+    "category": "Rau củ",
+    "clueVi": "Trái xanh nhớt nướng mỡ hành luộc chấm chao"
+  },
+  {
+    "id": 63,
+    "word": "CELERY",
+    "meaningVi": "Rau Cần Tây",
+    "category": "Rau củ",
+    "clueVi": "Cọng rau thơm giòn xào thịt bò ép nước giải độc"
+  },
+  {
+    "id": 64,
+    "word": "SCALLION",
+    "meaningVi": "Hành Lá",
+    "category": "Rau củ",
+    "clueVi": "Cọng hành xanh rắc lên tô phở nóng thơm nức"
+  },
+  {
+    "id": 65,
+    "word": "SHALLOT",
+    "meaningVi": "Củ Hành Tím",
+    "category": "Rau củ",
+    "clueVi": "Củ nhỏ phi thơm vàng rộm rắc lên xôi xào nấu"
+  },
+  {
+    "id": 66,
+    "word": "LEEK",
+    "meaningVi": "Hành Ba Rô",
+    "category": "Rau củ",
+    "clueVi": "Hành cọng to thơm thanh tao nấu các món chay"
+  },
+  {
+    "id": 67,
+    "word": "TURMERIC",
+    "meaningVi": "Củ Nghệ",
+    "category": "Rau củ",
+    "clueVi": "Củ vàng cam kho cá bớt tanh kho nghệ chữa đau dạ dày"
+  },
+  {
+    "id": 68,
+    "word": "GALANGAL",
+    "meaningVi": "Củ Riềng",
+    "category": "Rau củ",
+    "clueVi": "Củ cay thơm nồng kho cá riềng sả gia truyền"
+  },
+  {
+    "id": 69,
+    "word": "KOHLRABI",
+    "meaningVi": "Củ Su Hào",
+    "category": "Rau củ",
+    "clueVi": "Củ tròn xào giòn hầm canh sườn thanh mát"
+  },
+  {
+    "id": 70,
+    "word": "ASPARAGUS",
+    "meaningVi": "Măng Tây",
+    "category": "Rau củ",
+    "clueVi": "Ngọn mầm giòn ngọt xào tỏi xào bò dinh dưỡng cao"
+  },
+  {
+    "id": 71,
+    "word": "CASSAVA",
+    "meaningVi": "Củ Khoai Mì",
+    "category": "Rau củ",
+    "clueVi": "Củ sắn dẻo bùi hấp nước cốt dừa rắc muối mè"
+  },
+  {
+    "id": 72,
+    "word": "SWEETPOTATO",
+    "meaningVi": "Khoai Lang",
+    "category": "Rau củ",
+    "clueVi": "Củ ngọt bùi nướng than hồng thơm phức mùa đông"
+  },
+  {
+    "id": 73,
+    "word": "BITTERMELON",
+    "meaningVi": "Mướp Đắng",
+    "category": "Rau củ",
+    "clueVi": "Trái sần sùi vị đắng thanh nhồi thịt hầm canh"
+  },
+  {
+    "id": 74,
+    "word": "WINTERMELON",
+    "meaningVi": "Quả Bí Đao",
+    "category": "Rau củ",
+    "clueVi": "Trái thon dài nấu canh tôm nước sâm thanh mát"
+  },
+  {
+    "id": 75,
+    "word": "WATERSPINACH",
+    "meaningVi": "Rau Muống",
+    "category": "Rau củ",
+    "clueVi": "Rau quốc dân giòn rụm xào tỏi xanh mướt mâm cơm"
+  },
+  {
+    "id": 76,
+    "word": "PEA",
+    "meaningVi": "Đậu Hà Lan",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt tròn xanh ngọt giòn trong quả đậu que dài"
+  },
+  {
+    "id": 77,
+    "word": "BEAN",
+    "meaningVi": "Hạt Đậu Que",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt đậu xào thịt luộc chấm kho quẹt giòn ngọt"
+  },
+  {
+    "id": 78,
+    "word": "SOYBEAN",
+    "meaningVi": "Đậu Nành",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt đậu vàng làm sữa hạt đậu hũ thanh đạm"
+  },
+  {
+    "id": 79,
+    "word": "PEANUT",
+    "meaningVi": "Củ Đậu Phộng",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt củ giòn bùi rang muối húng lìu ăn vặt đậm đà"
+  },
+  {
+    "id": 80,
+    "word": "BLACKBEAN",
+    "meaningVi": "Hạt Đậu Đen",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt đen tuyền nấu chè đỗ đen giải nhiệt mùa hè"
+  },
+  {
+    "id": 81,
+    "word": "MUNGBEAN",
+    "meaningVi": "Hạt Đậu Xanh",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt xanh ruột vàng nấu xôi chè làm bánh tét"
+  },
+  {
+    "id": 82,
+    "word": "CHICKPEA",
+    "meaningVi": "Hạt Đậu Gà",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt bùi hình mỏ gà nấu cà ri súp dinh dưỡng"
+  },
+  {
+    "id": 83,
+    "word": "LOTUSSEED",
+    "meaningVi": "Hạt Sen",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt sen bùi ngọt an thần nấu chè long nhãn thanh tao"
+  },
+  {
+    "id": 84,
+    "word": "RICE",
+    "meaningVi": "Lúa Gạo",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt ngọc trời nuôi sống bao thế hệ người Việt"
+  },
+  {
+    "id": 85,
+    "word": "WHEAT",
+    "meaningVi": "Lúa Mì",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt làm ra bột nướng bánh mì giòn tan"
+  },
+  {
+    "id": 86,
+    "word": "OAT",
+    "meaningVi": "Yến Mạch",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt dinh dưỡng nấu cháo yến mạch tốt tim mạch"
+  },
+  {
+    "id": 87,
+    "word": "BARLEY",
+    "meaningVi": "Lúa Mạch",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt ngũ cốc vàng óng nấu cháo thanh nhiệt"
+  },
+  {
+    "id": 88,
+    "word": "SESAME",
+    "meaningVi": "Hạt Mè Vừng",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt mè rang thơm rắc chè làm muối mè ăn xôi"
+  },
+  {
+    "id": 89,
+    "word": "SUNFLOWER",
+    "meaningVi": "Hạt Hướng Dương",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt cắn tí tách ngày Tết bên tách trà ấm"
+  },
+  {
+    "id": 90,
+    "word": "PUMPKINSEED",
+    "meaningVi": "Hạt Bí Ngô",
+    "category": "Hạt & Ngũ cốc",
+    "clueVi": "Hạt dẹt xanh giòn bùi nhâm nhi trò chuyện"
+  },
+  {
+    "id": 91,
+    "word": "MINT",
+    "meaningVi": "Rau Bạc Hà",
+    "category": "Thảo mộc",
+    "clueVi": "Lá rau thơm the mát hương thơm sảng khoái dễ chịu"
+  },
+  {
+    "id": 92,
+    "word": "BASIL",
+    "meaningVi": "Rau Húng Quế",
+    "category": "Thảo mộc",
+    "clueVi": "Lá rau thơm thơm nồng ăn kèm phở bò bún bò Huế"
+  },
+  {
+    "id": 93,
+    "word": "DILL",
+    "meaningVi": "Rau Thì Là",
+    "category": "Thảo mộc",
+    "clueVi": "Lá nhuyễn thơm nồng không thể thiếu nấu canh cá chả cá"
+  },
+  {
+    "id": 94,
+    "word": "LEMONGRASS",
+    "meaningVi": "Cây Sả",
+    "category": "Thảo mộc",
+    "clueVi": "Tép sả thơm lừng ướp thịt kho nấu bún bò đậm vị"
+  },
+  {
+    "id": 95,
+    "word": "CINNAMON",
+    "meaningVi": "Quế Cây",
+    "category": "Thảo mộc",
+    "clueVi": "Vỏ cây thơm ngọt cay nồng nấu nước dùng phở truyền thống"
+  },
+  {
+    "id": 96,
+    "word": "MUSHROOM",
+    "meaningVi": "Nấm Rơm",
+    "category": "Nấm",
+    "clueVi": "Búp nấm tròn xoe nấu canh kho quẹt ngọt thanh"
+  },
+  {
+    "id": 97,
+    "word": "SHIITAKE",
+    "meaningVi": "Nấm Hương",
+    "category": "Nấm",
+    "clueVi": "Nấm tai nâu thơm lừng xào miến nấu canh bóng"
+  },
+  {
+    "id": 98,
+    "word": "ENOKI",
+    "meaningVi": "Nấm Kim Châm",
+    "category": "Nấm",
+    "clueVi": "Chùm nấm trắng dài giòn ngọt nhúng lẩu nướng bò"
+  },
+  {
+    "id": 99,
+    "word": "OYSTERMUSH",
+    "meaningVi": "Nấm Bào Ngư",
+    "category": "Nấm",
+    "clueVi": "Nấm tai xòe dai giòn xào sả ớt xé sợi rim"
+  },
+  {
+    "id": 100,
+    "word": "WOODEAR",
+    "meaningVi": "Nấm Mộc Nhĩ",
+    "category": "Nấm",
+    "clueVi": "Nấm tai mèo đen giòn sần sật băm làm nem rán"
+  }
+]

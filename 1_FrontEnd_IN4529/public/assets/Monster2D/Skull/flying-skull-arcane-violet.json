@@ -1,0 +1,1636 @@
+{
+  "frames": [
+    {
+      "filename": "flying-skull-6664be21 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 1",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 2",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 3",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 4",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 5",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 6",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 7",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 8",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 9",
+      "frame": {
+        "x": 864,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 10",
+      "frame": {
+        "x": 0,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 11",
+      "frame": {
+        "x": 96,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 12",
+      "frame": {
+        "x": 192,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 13",
+      "frame": {
+        "x": 288,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 14",
+      "frame": {
+        "x": 384,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 15",
+      "frame": {
+        "x": 480,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 16",
+      "frame": {
+        "x": 576,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 17",
+      "frame": {
+        "x": 672,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 18",
+      "frame": {
+        "x": 768,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 19",
+      "frame": {
+        "x": 864,
+        "y": 132,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 20",
+      "frame": {
+        "x": 0,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 21",
+      "frame": {
+        "x": 96,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 22",
+      "frame": {
+        "x": 192,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 23",
+      "frame": {
+        "x": 288,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 24",
+      "frame": {
+        "x": 384,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 25",
+      "frame": {
+        "x": 480,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 26",
+      "frame": {
+        "x": 576,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 27",
+      "frame": {
+        "x": 672,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 28",
+      "frame": {
+        "x": 768,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 29",
+      "frame": {
+        "x": 864,
+        "y": 264,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 30",
+      "frame": {
+        "x": 0,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 31",
+      "frame": {
+        "x": 96,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 32",
+      "frame": {
+        "x": 192,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 33",
+      "frame": {
+        "x": 288,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 34",
+      "frame": {
+        "x": 384,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 35",
+      "frame": {
+        "x": 480,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 36",
+      "frame": {
+        "x": 576,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 37",
+      "frame": {
+        "x": 672,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 38",
+      "frame": {
+        "x": 768,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 39",
+      "frame": {
+        "x": 864,
+        "y": 396,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 40",
+      "frame": {
+        "x": 0,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 41",
+      "frame": {
+        "x": 96,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 42",
+      "frame": {
+        "x": 192,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 43",
+      "frame": {
+        "x": 288,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 44",
+      "frame": {
+        "x": 384,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 45",
+      "frame": {
+        "x": 480,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 46",
+      "frame": {
+        "x": 576,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 47",
+      "frame": {
+        "x": 672,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 48",
+      "frame": {
+        "x": 768,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 49",
+      "frame": {
+        "x": 864,
+        "y": 528,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 50",
+      "frame": {
+        "x": 0,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 51",
+      "frame": {
+        "x": 96,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 52",
+      "frame": {
+        "x": 192,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 53",
+      "frame": {
+        "x": 288,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 54",
+      "frame": {
+        "x": 384,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 55",
+      "frame": {
+        "x": 480,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 56",
+      "frame": {
+        "x": 576,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 57",
+      "frame": {
+        "x": 672,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 58",
+      "frame": {
+        "x": 768,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 59",
+      "frame": {
+        "x": 864,
+        "y": 660,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 60",
+      "frame": {
+        "x": 0,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 61",
+      "frame": {
+        "x": 96,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 62",
+      "frame": {
+        "x": 192,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 63",
+      "frame": {
+        "x": 288,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 64",
+      "frame": {
+        "x": 384,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 65",
+      "frame": {
+        "x": 480,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 66",
+      "frame": {
+        "x": 576,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 67",
+      "frame": {
+        "x": 672,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 68",
+      "frame": {
+        "x": 768,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 69",
+      "frame": {
+        "x": 864,
+        "y": 792,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 70",
+      "frame": {
+        "x": 0,
+        "y": 924,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    },
+    {
+      "filename": "flying-skull-6664be21 71",
+      "frame": {
+        "x": 96,
+        "y": 924,
+        "w": 96,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 132
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://pixelfx.io",
+    "version": "1",
+    "image": "flying-skull-6664be21.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 960,
+      "h": 1056
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "flying-skull",
+        "from": 0,
+        "to": 71,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "critters/flying-skull",
+      "name": "Flying skull",
+      "fps": 30,
+      "loop": true,
+      "frames": 72,
+      "frameSize": [
+        96,
+        132
+      ],
+      "pivot": [
+        48,
+        120
+      ],
+      "columns": 10,
+      "options": {
+        "palette": [
+          "#140a26",
+          "#2b1252",
+          "#481c88",
+          "#6b2cc0",
+          "#9a48ec",
+          "#9a48ec",
+          "#c684ff",
+          "#ecc8ff",
+          "#ffffff"
+        ]
+      }
+    }
+  }
+}

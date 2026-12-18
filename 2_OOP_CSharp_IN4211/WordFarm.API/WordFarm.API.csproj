@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- [MÔN 3 - BACK-END IN4533] Tầng 4 Presentation API: RESTful Controllers, JWT, RFC 9457, Swagger -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.*" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WordFarm.Application\WordFarm.Application.csproj" />
+    <ProjectReference Include="..\WordFarm.Infrastructure\WordFarm.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\3_BackEnd_IN4533\database\vocab_100.json" CopyToOutputDirectory="PreserveNewest" Link="vocab_100.json" />
+  </ItemGroup>
+</Project>

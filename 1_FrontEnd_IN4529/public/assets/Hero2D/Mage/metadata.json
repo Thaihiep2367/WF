@@ -1,0 +1,36 @@
+{
+  "group_id": "a0548820-dcf9-42bb-9aad-974b715730de",
+  "states": [
+    {
+      "character": {
+        "id": "a5f6fdf0-4477-4377-8471-b0c9764d73c8",
+        "name": "Mage",
+        "prompt": "chibi cute mage, big head and small body, tall pointed purple wizard hat with a gold band, deep purple robe with gold trim and a small cape, orange glowing eyes, brown boots, holding a long wooden staff topped with a glowing purple orb in the left hand, staff fully visible with its full length and orb and not obstructed by the body or head, simple blocky shapes, clean readable silhouette, selective outline, soft shading with hue-shifted shadows, bright saturated colors",
+        "size": {
+          "width": 32,
+          "height": 32
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-12-05T14:41:28.943158+00:00"
+      },
+      "folder": "Mage",
+      "frames": {
+        "rotations": {
+          "south": "Mage/rotations/south.png",
+          "south-east": "Mage/rotations/south-east.png",
+          "east": "Mage/rotations/east.png",
+          "north-east": "Mage/rotations/north-east.png",
+          "north": "Mage/rotations/north.png",
+          "north-west": "Mage/rotations/north-west.png",
+          "west": "Mage/rotations/west.png",
+          "south-west": "Mage/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-05T14:50:59.529928"
+}

@@ -1,0 +1,3374 @@
+{
+  "frames": [
+    {
+      "filename": "meteor-3e5c0585 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 1",
+      "frame": {
+        "x": 272,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 2",
+      "frame": {
+        "x": 544,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 3",
+      "frame": {
+        "x": 816,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 4",
+      "frame": {
+        "x": 1088,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 5",
+      "frame": {
+        "x": 1360,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 6",
+      "frame": {
+        "x": 1632,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 7",
+      "frame": {
+        "x": 1904,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 8",
+      "frame": {
+        "x": 2176,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 9",
+      "frame": {
+        "x": 2448,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 10",
+      "frame": {
+        "x": 2720,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 11",
+      "frame": {
+        "x": 2992,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 12",
+      "frame": {
+        "x": 0,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 13",
+      "frame": {
+        "x": 272,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 14",
+      "frame": {
+        "x": 544,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 15",
+      "frame": {
+        "x": 816,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 16",
+      "frame": {
+        "x": 1088,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 17",
+      "frame": {
+        "x": 1360,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 18",
+      "frame": {
+        "x": 1632,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 19",
+      "frame": {
+        "x": 1904,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 20",
+      "frame": {
+        "x": 2176,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 21",
+      "frame": {
+        "x": 2448,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 22",
+      "frame": {
+        "x": 2720,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 23",
+      "frame": {
+        "x": 2992,
+        "y": 232,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 24",
+      "frame": {
+        "x": 0,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 25",
+      "frame": {
+        "x": 272,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 26",
+      "frame": {
+        "x": 544,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 27",
+      "frame": {
+        "x": 816,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 28",
+      "frame": {
+        "x": 1088,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 29",
+      "frame": {
+        "x": 1360,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 30",
+      "frame": {
+        "x": 1632,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 31",
+      "frame": {
+        "x": 1904,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 32",
+      "frame": {
+        "x": 2176,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 33",
+      "frame": {
+        "x": 2448,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 34",
+      "frame": {
+        "x": 2720,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 35",
+      "frame": {
+        "x": 2992,
+        "y": 464,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 36",
+      "frame": {
+        "x": 0,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 37",
+      "frame": {
+        "x": 272,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 38",
+      "frame": {
+        "x": 544,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 39",
+      "frame": {
+        "x": 816,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 40",
+      "frame": {
+        "x": 1088,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 41",
+      "frame": {
+        "x": 1360,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 42",
+      "frame": {
+        "x": 1632,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 43",
+      "frame": {
+        "x": 1904,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 44",
+      "frame": {
+        "x": 2176,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 45",
+      "frame": {
+        "x": 2448,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 46",
+      "frame": {
+        "x": 2720,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 47",
+      "frame": {
+        "x": 2992,
+        "y": 696,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 48",
+      "frame": {
+        "x": 0,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 49",
+      "frame": {
+        "x": 272,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 50",
+      "frame": {
+        "x": 544,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 51",
+      "frame": {
+        "x": 816,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 52",
+      "frame": {
+        "x": 1088,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 53",
+      "frame": {
+        "x": 1360,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 54",
+      "frame": {
+        "x": 1632,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 55",
+      "frame": {
+        "x": 1904,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 56",
+      "frame": {
+        "x": 2176,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 57",
+      "frame": {
+        "x": 2448,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 58",
+      "frame": {
+        "x": 2720,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 59",
+      "frame": {
+        "x": 2992,
+        "y": 928,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 60",
+      "frame": {
+        "x": 0,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 61",
+      "frame": {
+        "x": 272,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 62",
+      "frame": {
+        "x": 544,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 63",
+      "frame": {
+        "x": 816,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 64",
+      "frame": {
+        "x": 1088,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 65",
+      "frame": {
+        "x": 1360,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 66",
+      "frame": {
+        "x": 1632,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 67",
+      "frame": {
+        "x": 1904,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 68",
+      "frame": {
+        "x": 2176,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 69",
+      "frame": {
+        "x": 2448,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 70",
+      "frame": {
+        "x": 2720,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 71",
+      "frame": {
+        "x": 2992,
+        "y": 1160,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 72",
+      "frame": {
+        "x": 0,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 73",
+      "frame": {
+        "x": 272,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 74",
+      "frame": {
+        "x": 544,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 75",
+      "frame": {
+        "x": 816,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 76",
+      "frame": {
+        "x": 1088,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 77",
+      "frame": {
+        "x": 1360,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 78",
+      "frame": {
+        "x": 1632,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 79",
+      "frame": {
+        "x": 1904,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 80",
+      "frame": {
+        "x": 2176,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 81",
+      "frame": {
+        "x": 2448,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 82",
+      "frame": {
+        "x": 2720,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 83",
+      "frame": {
+        "x": 2992,
+        "y": 1392,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 84",
+      "frame": {
+        "x": 0,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 85",
+      "frame": {
+        "x": 272,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 86",
+      "frame": {
+        "x": 544,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 87",
+      "frame": {
+        "x": 816,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 88",
+      "frame": {
+        "x": 1088,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 89",
+      "frame": {
+        "x": 1360,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 90",
+      "frame": {
+        "x": 1632,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 91",
+      "frame": {
+        "x": 1904,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 92",
+      "frame": {
+        "x": 2176,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 93",
+      "frame": {
+        "x": 2448,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 94",
+      "frame": {
+        "x": 2720,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 95",
+      "frame": {
+        "x": 2992,
+        "y": 1624,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 96",
+      "frame": {
+        "x": 0,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 97",
+      "frame": {
+        "x": 272,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 98",
+      "frame": {
+        "x": 544,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 99",
+      "frame": {
+        "x": 816,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 100",
+      "frame": {
+        "x": 1088,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 101",
+      "frame": {
+        "x": 1360,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 102",
+      "frame": {
+        "x": 1632,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 103",
+      "frame": {
+        "x": 1904,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 104",
+      "frame": {
+        "x": 2176,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 105",
+      "frame": {
+        "x": 2448,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 106",
+      "frame": {
+        "x": 2720,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 107",
+      "frame": {
+        "x": 2992,
+        "y": 1856,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 108",
+      "frame": {
+        "x": 0,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 109",
+      "frame": {
+        "x": 272,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 110",
+      "frame": {
+        "x": 544,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 111",
+      "frame": {
+        "x": 816,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 112",
+      "frame": {
+        "x": 1088,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 113",
+      "frame": {
+        "x": 1360,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 114",
+      "frame": {
+        "x": 1632,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 115",
+      "frame": {
+        "x": 1904,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 116",
+      "frame": {
+        "x": 2176,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 117",
+      "frame": {
+        "x": 2448,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 118",
+      "frame": {
+        "x": 2720,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 119",
+      "frame": {
+        "x": 2992,
+        "y": 2088,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 120",
+      "frame": {
+        "x": 0,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 121",
+      "frame": {
+        "x": 272,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 122",
+      "frame": {
+        "x": 544,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 123",
+      "frame": {
+        "x": 816,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 124",
+      "frame": {
+        "x": 1088,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 125",
+      "frame": {
+        "x": 1360,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 126",
+      "frame": {
+        "x": 1632,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 127",
+      "frame": {
+        "x": 1904,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 128",
+      "frame": {
+        "x": 2176,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 129",
+      "frame": {
+        "x": 2448,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 130",
+      "frame": {
+        "x": 2720,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 131",
+      "frame": {
+        "x": 2992,
+        "y": 2320,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 132",
+      "frame": {
+        "x": 0,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 133",
+      "frame": {
+        "x": 272,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 134",
+      "frame": {
+        "x": 544,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 135",
+      "frame": {
+        "x": 816,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 136",
+      "frame": {
+        "x": 1088,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 137",
+      "frame": {
+        "x": 1360,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 138",
+      "frame": {
+        "x": 1632,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 139",
+      "frame": {
+        "x": 1904,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 140",
+      "frame": {
+        "x": 2176,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 141",
+      "frame": {
+        "x": 2448,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 142",
+      "frame": {
+        "x": 2720,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 143",
+      "frame": {
+        "x": 2992,
+        "y": 2552,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 144",
+      "frame": {
+        "x": 0,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 145",
+      "frame": {
+        "x": 272,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 146",
+      "frame": {
+        "x": 544,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 147",
+      "frame": {
+        "x": 816,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 148",
+      "frame": {
+        "x": 1088,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 149",
+      "frame": {
+        "x": 1360,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    },
+    {
+      "filename": "meteor-3e5c0585 150",
+      "frame": {
+        "x": 1632,
+        "y": 2784,
+        "w": 272,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 232
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://pixelfx.io",
+    "version": "1",
+    "image": "meteor-3e5c0585.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 3264,
+      "h": 3016
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "meteor",
+        "from": 0,
+        "to": 150,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "fire/meteor",
+      "name": "Meteor",
+      "fps": 30,
+      "loop": false,
+      "frames": 151,
+      "frameSize": [
+        272,
+        232
+      ],
+      "pivot": [
+        150,
+        208
+      ],
+      "columns": 12,
+      "options": {
+        "palette": [
+          "#0c1430",
+          "#162c5c",
+          "#1f4f94",
+          "#2f7fcc",
+          "#58b4ec",
+          "#58b4ec",
+          "#9bdcff",
+          "#d8f4ff",
+          "#ffffff"
+        ]
+      }
+    }
+  }
+}
